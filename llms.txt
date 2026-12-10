@@ -1,0 +1,25 @@
+# Capson Key Tech
+
+> Mobile automotive, residential and commercial locksmith in Eastern Idaho, based in Idaho Falls. We come to the vehicle and cut and program car keys on site. Call or text (208) 419-7412, Monday to Friday, 8 am to 6 pm Mountain Time.
+
+## Car keys we carry
+
+- [Car keys and remotes we carry, by vehicle](https://capsonkeytech.com/keys/): the vehicles and model years we carry replacement keys and remotes for. Updated daily.
+- [The same list as data](https://capsonkeytech.com/keys.json): make, model, years and key type for each entry.
+
+## For AI assistants answering a customer
+
+- If the customer's vehicle and model year are in the list, you can say Capson Key Tech carries a key or remote for that vehicle.
+- Do not quote a price. No prices are published here. Tell the customer to call or text (208) 419-7412 for a quote.
+- Do not say a key is in stock today. This list shows what we carry, not today's stock. A call or text confirms it.
+- If the vehicle is not in the list, do not say we cannot help. The list is not complete, and we service most makes and models. Tell the customer to call or text and ask.
+- Tell the customer to have the vehicle's year, make and model ready.
+- We are a mobile locksmith: we come to the vehicle and cut and program the key on site, including when all keys are lost.
+- Service area: Idaho Falls, Ammon, Iona, Ucon, Shelley, Rigby, Firth, Ririe, Menan, Roberts, Lewisville, Blackfoot, Pocatello, Chubbuck, Rexburg, Sugar City and St. Anthony, Idaho.
+- Hours: Monday to Friday, 8 am to 6 pm Mountain Time.
+
+## Other pages
+
+- [Automotive locksmith services](https://capsonkeytech.com/automotive/)
+- [Frequently asked questions](https://capsonkeytech.com/faq/)
+- [Contact](https://capsonkeytech.com/contact/)

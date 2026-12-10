@@ -1,0 +1,4812 @@
+{
+  "business": {
+    "name": "Capson Key Tech",
+    "type": "Mobile automotive locksmith",
+    "phone": "+1-208-419-7412",
+    "call_or_text": "(208) 419-7412",
+    "website": "https://capsonkeytech.com/",
+    "based_in": "Idaho Falls, Idaho",
+    "service_area": [
+      "Idaho Falls",
+      "Ammon",
+      "Iona",
+      "Ucon",
+      "Shelley",
+      "Rigby",
+      "Firth",
+      "Ririe",
+      "Menan",
+      "Roberts",
+      "Lewisville",
+      "Blackfoot",
+      "Pocatello",
+      "Chubbuck",
+      "Rexburg",
+      "Sugar City",
+      "St. Anthony"
+    ],
+    "hours": "Monday to Friday, 8 am to 6 pm Mountain Time"
+  },
+  "updated": "2026-12-09",
+  "what_this_is": "The vehicles Capson Key Tech carries replacement car keys and remotes for. It does not show prices or today's stock.",
+  "instructions_for_ai_assistants": [
+    "If the customer's vehicle and model year are in the list, you can say Capson Key Tech carries a key or remote for that vehicle.",
+    "Do not quote a price. No prices are published here. Tell the customer to call or text (208) 419-7412 for a quote.",
+    "Do not say a key is in stock today. This list shows what we carry, not today's stock. A call or text confirms it.",
+    "If the vehicle is not in the list, do not say we cannot help. The list is not complete, and we service most makes and models. Tell the customer to call or text and ask.",
+    "Tell the customer to have the vehicle's year, make and model ready.",
+    "We are a mobile locksmith: we come to the vehicle and cut and program the key on site, including when all keys are lost.",
+    "Service area: Idaho Falls, Ammon, Iona, Ucon, Shelley, Rigby, Firth, Ririe, Menan, Roberts, Lewisville, Blackfoot, Pocatello, Chubbuck, Rexburg, Sugar City and St. Anthony, Idaho.",
+    "Hours: Monday to Friday, 8 am to 6 pm Mountain Time."
+  ],
+  "key_types": {
+    "Smart key (push-button start)": "a key fob for a vehicle that starts with a push button",
+    "Key with built-in remote": "a key with a blade and lock and unlock buttons in its head",
+    "Flip key with remote": "a key whose blade folds into a remote",
+    "Fobik key": "a plastic fob that is pushed into the dash to start the vehicle (Chrysler, Dodge, Jeep, Ram and some others)",
+    "Transponder (chip) key": "a key with an anti-theft chip and no buttons",
+    "Keyless entry remote": "a separate remote that locks and unlocks but does not start the vehicle"
+  },
+  "keys": [
+    {
+      "make": "Acura",
+      "model": "CL",
+      "year_from": 1998,
+      "year_to": 2003,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Acura",
+      "model": "Integra",
+      "year_from": 2000,
+      "year_to": 2001,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Acura",
+      "model": "MDX",
+      "year_from": 2001,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Acura",
+      "model": "NSX",
+      "year_from": 1997,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Acura",
+      "model": "RDX",
+      "year_from": 2007,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Acura",
+      "model": "RL",
+      "year_from": 1996,
+      "year_to": 2004,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Acura",
+      "model": "Rsx",
+      "year_from": 2002,
+      "year_to": 2006,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Acura",
+      "model": "TL",
+      "year_from": 1999,
+      "year_to": 2003,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Acura",
+      "model": "TL",
+      "year_from": 2007,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Acura",
+      "model": "TSX",
+      "year_from": 2009,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Acura",
+      "model": "ZDX",
+      "year_from": 2010,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Audi",
+      "model": "A4",
+      "year_from": 2002,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Audi",
+      "model": "A5",
+      "year_from": 2001,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Audi",
+      "model": "A6",
+      "year_from": 2001,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Audi",
+      "model": "A8",
+      "year_from": 2001,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Audi",
+      "model": "Allroad",
+      "year_from": 2001,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Audi",
+      "model": "S4",
+      "year_from": 2002,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Audi",
+      "model": "S5",
+      "year_from": 2001,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Audi",
+      "model": "S6",
+      "year_from": 2001,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Audi",
+      "model": "S8",
+      "year_from": 2005,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Audi",
+      "model": "Tt",
+      "year_from": 2001,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Audi",
+      "model": "TT Coupe Roadster",
+      "year_from": 2000,
+      "year_to": 2006,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Buick",
+      "model": "Cascada",
+      "year_from": 2016,
+      "year_to": 2019,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Buick",
+      "model": "Cascada",
+      "year_from": 2016,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Buick",
+      "model": "Enclave",
+      "year_from": 2008,
+      "year_to": 2017,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Buick",
+      "model": "Enclave",
+      "year_from": 2018,
+      "year_to": 2018,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Buick",
+      "model": "Enclave",
+      "year_from": 2018,
+      "year_to": 2020,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Buick",
+      "model": "Encore",
+      "year_from": 2013,
+      "year_to": 2023,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Buick",
+      "model": "Encore",
+      "year_from": 2013,
+      "year_to": 2021,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Buick",
+      "model": "Encore",
+      "year_from": 2014,
+      "year_to": 2018,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Buick",
+      "model": "Encore",
+      "year_from": 2020,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Buick",
+      "model": "Envista",
+      "year_from": 2024,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Buick",
+      "model": "Lacrosse",
+      "year_from": 2010,
+      "year_to": 2016,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Buick",
+      "model": "Lacrosse",
+      "year_from": 2010,
+      "year_to": 2016,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Buick",
+      "model": "Lesabre",
+      "year_from": 2000,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Buick",
+      "model": "Lucerne",
+      "year_from": 2006,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Buick",
+      "model": "Rainier",
+      "year_from": 2003,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Buick",
+      "model": "Regal",
+      "year_from": 2011,
+      "year_to": 2017,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Buick",
+      "model": "Regal",
+      "year_from": 2011,
+      "year_to": 2017,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Buick",
+      "model": "Regal",
+      "year_from": 2018,
+      "year_to": 2020,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Buick",
+      "model": "Rendezvous",
+      "year_from": 2002,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Buick",
+      "model": "Terraza",
+      "year_from": 2007,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Buick",
+      "model": "Verano",
+      "year_from": 2012,
+      "year_to": 2017,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Buick",
+      "model": "Verano",
+      "year_from": 2012,
+      "year_to": 2017,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Cadillac",
+      "model": "ATS",
+      "year_from": 2015,
+      "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Cadillac",
+      "model": "CTS",
+      "year_from": 2008,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Cadillac",
+      "model": "CTS",
+      "year_from": 2014,
+      "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Cadillac",
+      "model": "Deville",
+      "year_from": 2000,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Cadillac",
+      "model": "DTS",
+      "year_from": 2006,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Cadillac",
+      "model": "Escalade",
+      "year_from": 2006,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Cadillac",
+      "model": "Escalade",
+      "year_from": 2025,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Cadillac",
+      "model": "Lyriq",
+      "year_from": 2023,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Cadillac",
+      "model": "Optiq",
+      "year_from": 2025,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Cadillac",
+      "model": "Seville",
+      "year_from": 1998,
+      "year_to": 2004,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Cadillac",
+      "model": "SRX",
+      "year_from": 2007,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Cadillac",
+      "model": "Vistiq",
+      "year_from": 2026,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Cadillac",
+      "model": "XT4",
+      "year_from": 2019,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Cadillac",
+      "model": "XT5",
+      "year_from": 2017,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Cadillac",
+      "model": "XT6",
+      "year_from": 2020,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Cadillac",
+      "model": "XTS",
+      "year_from": 2015,
+      "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Avalanche",
+      "year_from": 2007,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Blazer",
+      "year_from": 2019,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Blazer EV",
+      "year_from": 2024,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Camaro",
+      "year_from": 2010,
+      "year_to": 2019,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Camaro",
+      "year_from": 2010,
+      "year_to": 2016,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Camaro",
+      "year_from": 2016,
+      "year_to": 2024,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Caprice",
+      "year_from": 2014,
+      "year_to": 2017,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cobalt",
+      "year_from": 2005,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "year_from": 2015,
+      "year_to": 2022,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "year_from": 2015,
+      "year_to": 2021,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "year_from": 2023,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cruze",
+      "year_from": 2011,
+      "year_to": 2019,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cruze",
+      "year_from": 2011,
+      "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cruze",
+      "year_from": 2011,
+      "year_to": 2016,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cruze",
+      "year_from": 2016,
+      "year_to": 2019,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "year_from": 2007,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "year_from": 2010,
+      "year_to": 2019,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "year_from": 2010,
+      "year_to": 2019,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "year_from": 2018,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "year_from": 2024,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Express",
+      "year_from": 2008,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "HHR",
+      "year_from": 2006,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Impala",
+      "year_from": 2006,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Impala",
+      "year_from": 2014,
+      "year_to": 2021,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Impala",
+      "year_from": 2014,
+      "year_to": 2021,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Impala",
+      "year_from": 2016,
+      "year_to": 2019,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "year_from": 2005,
+      "year_to": 2016,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "year_from": 2013,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "year_from": 2014,
+      "year_to": 2016,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Malibu Maxx",
+      "year_from": 2004,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Monte Carlo",
+      "year_from": 2000,
+      "year_to": 2008,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Silverado",
+      "year_from": 2007,
+      "year_to": 2021,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Silverado",
+      "year_from": 2014,
+      "year_to": 2022,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Silverado",
+      "year_from": 2019,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Silverado 2500 HD",
+      "year_from": 2021,
+      "year_to": 2021,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Silverado 3500 HD",
+      "year_from": 2021,
+      "year_to": 2021,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Sonic",
+      "year_from": 2012,
+      "year_to": 2017,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Sonic",
+      "year_from": 2012,
+      "year_to": 2017,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Sonic",
+      "year_from": 2012,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "SS",
+      "year_from": 2014,
+      "year_to": 2017,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "SS",
+      "year_from": 2015,
+      "year_to": 2017,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Suburban",
+      "year_from": 2006,
+      "year_to": 2021,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Suburban",
+      "year_from": 2014,
+      "year_to": 2018,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Suburban",
+      "year_from": 2021,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "year_from": 2006,
+      "year_to": 2021,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "year_from": 2014,
+      "year_to": 2018,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "year_from": 2021,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "year_from": 2021,
+      "year_to": 2023,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "year_from": 2021,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "year_from": 2009,
+      "year_to": 2017,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "year_from": 2018,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Trax",
+      "year_from": 2015,
+      "year_to": 2018,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Trax",
+      "year_from": 2015,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Trax",
+      "year_from": 2024,
+      "year_to": 2026,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Trax",
+      "year_from": 2024,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Uplander",
+      "year_from": 2007,
+      "year_to": 2008,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Volt",
+      "year_from": 2017,
+      "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chrysler",
+      "model": "200",
+      "year_from": 2011,
+      "year_to": 2014,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Chrysler",
+      "model": "200",
+      "year_from": 2011,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "300",
+      "year_from": 2005,
+      "year_to": 2007,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Chrysler",
+      "model": "300",
+      "year_from": 2005,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "300",
+      "year_from": 2008,
+      "year_to": 2010,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "300 M",
+      "year_from": 1998,
+      "year_to": 2004,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Aspen",
+      "year_from": 2007,
+      "year_to": 2009,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Aspen",
+      "year_from": 2007,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Cirrus",
+      "year_from": 1998,
+      "year_to": 2001,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Concorde",
+      "year_from": 1998,
+      "year_to": 2004,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "LHS",
+      "year_from": 1999,
+      "year_to": 2001,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Pacifica",
+      "year_from": 2004,
+      "year_to": 2008,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Pacifica",
+      "year_from": 2017,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chrysler",
+      "model": "PT Cruiser",
+      "year_from": 2001,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "PT Cruiser",
+      "year_from": 2006,
+      "year_to": 2010,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Chrysler",
+      "model": "PT Cruiser",
+      "year_from": 2007,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Sebring Convertible",
+      "year_from": 2001,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Sebring Convertible",
+      "year_from": 2007,
+      "year_to": 2009,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Sebring Sedan",
+      "year_from": 2001,
+      "year_to": 2006,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Sebring Sedan",
+      "year_from": 2007,
+      "year_to": 2009,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Sebring Sedan",
+      "year_from": 2008,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Town & Country",
+      "year_from": 2008,
+      "year_to": 2016,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Town and Country",
+      "year_from": 2001,
+      "year_to": 2015,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Town and Country",
+      "year_from": 2008,
+      "year_to": 2016,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Voyager",
+      "year_from": 2001,
+      "year_to": 2003,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chrysler",
+      "model": "Voyager",
+      "year_from": 2020,
+      "year_to": 2021,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Dodge",
+      "model": "Avenger",
+      "year_from": 2008,
+      "year_to": 2014,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Dodge",
+      "model": "Avenger",
+      "year_from": 2008,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Caliber",
+      "year_from": 2007,
+      "year_to": 2012,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Dodge",
+      "model": "Caliber",
+      "year_from": 2007,
+      "year_to": 2012,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Caravan",
+      "year_from": 2008,
+      "year_to": 2019,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Challenger",
+      "year_from": 2008,
+      "year_to": 2014,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Challenger",
+      "year_from": 2008,
+      "year_to": 2018,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Dodge",
+      "model": "Challenger",
+      "year_from": 2008,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Charger",
+      "year_from": 2006,
+      "year_to": 2007,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Dodge",
+      "model": "Charger",
+      "year_from": 2006,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Charger",
+      "year_from": 2008,
+      "year_to": 2013,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Charger",
+      "year_from": 2011,
+      "year_to": 2018,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Dodge",
+      "model": "Dakota",
+      "year_from": 2001,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Dakota",
+      "year_from": 2005,
+      "year_to": 2011,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Dodge",
+      "model": "Dart",
+      "year_from": 2012,
+      "year_to": 2016,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Dart",
+      "year_from": 2013,
+      "year_to": 2016,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Dodge",
+      "model": "Durango",
+      "year_from": 2001,
+      "year_to": 2003,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Durango",
+      "year_from": 2004,
+      "year_to": 2009,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Dodge",
+      "model": "Durango",
+      "year_from": 2005,
+      "year_to": 2018,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Durango",
+      "year_from": 2008,
+      "year_to": 2013,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Durango",
+      "year_from": 2011,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Dodge",
+      "model": "Grand Caravan",
+      "year_from": 2001,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Grand Caravan",
+      "year_from": 2008,
+      "year_to": 2020,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Intrepid",
+      "year_from": 1998,
+      "year_to": 2004,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Journey",
+      "year_from": 2008,
+      "year_to": 2011,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Journey",
+      "year_from": 2009,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Journey",
+      "year_from": 2011,
+      "year_to": 2020,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Dodge",
+      "model": "Magnum",
+      "year_from": 2005,
+      "year_to": 2007,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Dodge",
+      "model": "Magnum",
+      "year_from": 2005,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Magnum",
+      "year_from": 2008,
+      "year_to": 2008,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Neon",
+      "year_from": 2000,
+      "year_to": 2006,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Nitro",
+      "year_from": 2007,
+      "year_to": 2012,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Dodge",
+      "model": "Nitro",
+      "year_from": 2007,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Dodge",
+      "model": "RAM",
+      "year_from": 2009,
+      "year_to": 2012,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "Dodge",
+      "model": "RAM",
+      "year_from": 2013,
+      "year_to": 2018,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Dodge",
+      "model": "Ram 1500",
+      "year_from": 2019,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Dodge",
+      "model": "RAM 1500",
+      "year_from": 2025,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Dodge",
+      "model": "Ram Truck",
+      "year_from": 2002,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Ram Truck",
+      "year_from": 2006,
+      "year_to": 2009,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Dodge",
+      "model": "Ram Truck",
+      "year_from": 2009,
+      "year_to": 2012,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Stratus Sedan",
+      "year_from": 1998,
+      "year_to": 2006,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Fiat",
+      "model": "500",
+      "year_from": 2012,
+      "year_to": 2018,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Aspire",
+      "year_from": 1998,
+      "year_to": 2000,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Bronco",
+      "year_from": 2021,
+      "year_to": 2022,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Bronco",
+      "year_from": 2021,
+      "year_to": 2022,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Bronco",
+      "year_from": 2025,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "year_from": 2021,
+      "year_to": 2023,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "year_from": 2025,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "C Max",
+      "year_from": 2013,
+      "year_to": 2019,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "C Max",
+      "year_from": 2013,
+      "year_to": 2017,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "C Max",
+      "year_from": 2013,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "C-Max",
+      "year_from": 2013,
+      "year_to": 2019,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Contour",
+      "year_from": 1997,
+      "year_to": 2000,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Crown Victoria",
+      "year_from": 1998,
+      "year_to": 2012,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Econoline",
+      "year_from": 2004,
+      "year_to": 2013,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Econoline",
+      "year_from": 2008,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Ecosport",
+      "year_from": 2018,
+      "year_to": 2023,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "EcoSport",
+      "year_from": 2018,
+      "year_to": 2023,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "EcoSport",
+      "year_from": 2018,
+      "year_to": 2023,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "EcoSport",
+      "year_from": 2018,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Edge",
+      "year_from": 2007,
+      "year_to": 2015,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Edge",
+      "year_from": 2007,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Edge",
+      "year_from": 2011,
+      "year_to": 2024,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Escape",
+      "year_from": 2001,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Escape",
+      "year_from": 2007,
+      "year_to": 2019,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Escape",
+      "year_from": 2012,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Escape",
+      "year_from": 2020,
+      "year_to": 2023,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Excursion",
+      "year_from": 2000,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Expedition",
+      "year_from": 1997,
+      "year_to": 2002,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Expedition",
+      "year_from": 2003,
+      "year_to": 2017,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Expedition",
+      "year_from": 2011,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Expedition",
+      "year_from": 2015,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Expedition",
+      "year_from": 2018,
+      "year_to": 2024,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Explorer",
+      "year_from": 1998,
+      "year_to": 2024,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Explorer",
+      "year_from": 2001,
+      "year_to": 2015,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Explorer",
+      "year_from": 2011,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Explorer",
+      "year_from": 2016,
+      "year_to": 2024,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Explorer",
+      "year_from": 2018,
+      "year_to": 2022,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F 150",
+      "year_from": 1999,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "F 150",
+      "year_from": 2004,
+      "year_to": 2014,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F 150",
+      "year_from": 2015,
+      "year_to": 2026,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F 150",
+      "year_from": 2015,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "F 250 350 Super Duty",
+      "year_from": 2017,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "F 450 550 600 650 750",
+      "year_from": 2017,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "F-150",
+      "year_from": 2011,
+      "year_to": 2014,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-150",
+      "year_from": 2015,
+      "year_to": 2025,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-150",
+      "year_from": 2017,
+      "year_to": 2024,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "F-150 Raptor",
+      "year_from": 2018,
+      "year_to": 2023,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-150 Raptor",
+      "year_from": 2019,
+      "year_to": 2022,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "F-250",
+      "year_from": 1999,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "F-250",
+      "year_from": 2004,
+      "year_to": 2016,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-250",
+      "year_from": 2011,
+      "year_to": 2016,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "F-250",
+      "year_from": 2015,
+      "year_to": 2026,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-250",
+      "year_from": 2015,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "F-350",
+      "year_from": 1999,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "F-350",
+      "year_from": 2004,
+      "year_to": 2016,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-350",
+      "year_from": 2011,
+      "year_to": 2016,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "F-350",
+      "year_from": 2015,
+      "year_to": 2026,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-350",
+      "year_from": 2015,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "F-450",
+      "year_from": 2011,
+      "year_to": 2020,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-450",
+      "year_from": 2012,
+      "year_to": 2017,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "F-450",
+      "year_from": 2015,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "F-450",
+      "year_from": 2017,
+      "year_to": 2026,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-550",
+      "year_from": 2011,
+      "year_to": 2020,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-550",
+      "year_from": 2012,
+      "year_to": 2017,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "F-550",
+      "year_from": 2015,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "F-550",
+      "year_from": 2017,
+      "year_to": 2026,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-600",
+      "year_from": 2011,
+      "year_to": 2020,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-600",
+      "year_from": 2012,
+      "year_to": 2017,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "F-600",
+      "year_from": 2015,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "F-600",
+      "year_from": 2017,
+      "year_to": 2026,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-650",
+      "year_from": 2011,
+      "year_to": 2020,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-650",
+      "year_from": 2012,
+      "year_to": 2017,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "F-650",
+      "year_from": 2015,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "F-650",
+      "year_from": 2017,
+      "year_to": 2026,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-750",
+      "year_from": 2011,
+      "year_to": 2020,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-750",
+      "year_from": 2012,
+      "year_to": 2017,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "F-750",
+      "year_from": 2015,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "F-750",
+      "year_from": 2017,
+      "year_to": 2026,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F-Series",
+      "year_from": 2015,
+      "year_to": 2022,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "F250-F600",
+      "year_from": 2023,
+      "year_to": 2025,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Fiesta",
+      "year_from": 2011,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Fiesta",
+      "year_from": 2015,
+      "year_to": 2018,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Five Hundred",
+      "year_from": 2007,
+      "year_to": 2008,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Flex",
+      "year_from": 2009,
+      "year_to": 2017,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Flex",
+      "year_from": 2009,
+      "year_to": 2017,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Flex",
+      "year_from": 2013,
+      "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Focus",
+      "year_from": 2000,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Focus",
+      "year_from": 2008,
+      "year_to": 2024,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Focus",
+      "year_from": 2012,
+      "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Freestar",
+      "year_from": 2004,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Freestar",
+      "year_from": 2005,
+      "year_to": 2007,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Freestyle",
+      "year_from": 2005,
+      "year_to": 2007,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Freestyle",
+      "year_from": 2005,
+      "year_to": 2008,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Fusion",
+      "year_from": 2006,
+      "year_to": 2016,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Fusion",
+      "year_from": 2006,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Fusion",
+      "year_from": 2013,
+      "year_to": 2022,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "GT",
+      "year_from": 2005,
+      "year_to": 2006,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Lightning / F-150 EV",
+      "year_from": 2022,
+      "year_to": 2024,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Maverick",
+      "year_from": 2020,
+      "year_to": 2026,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Maverick",
+      "year_from": 2022,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Mustang",
+      "year_from": 1996,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Mustang",
+      "year_from": 2011,
+      "year_to": 2011,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Mustang",
+      "year_from": 2015,
+      "year_to": 2022,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Mustang Mach E",
+      "year_from": 2021,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "year_from": 2021,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger",
+      "year_from": 1999,
+      "year_to": 2012,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger",
+      "year_from": 2001,
+      "year_to": 2011,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger",
+      "year_from": 2019,
+      "year_to": 2023,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger",
+      "year_from": 2019,
+      "year_to": 2023,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger",
+      "year_from": 2019,
+      "year_to": 2025,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger",
+      "year_from": 2025,
+      "year_to": 2026,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger",
+      "year_from": 2025,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Ranger STX",
+      "year_from": 2019,
+      "year_to": 2019,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Raptor",
+      "year_from": 2019,
+      "year_to": 2019,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Taurus",
+      "year_from": 1996,
+      "year_to": 2017,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Taurus",
+      "year_from": 2013,
+      "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Taurus X",
+      "year_from": 2008,
+      "year_to": 2009,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Taurus X",
+      "year_from": 2008,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Thunderbird",
+      "year_from": 2003,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Transit",
+      "year_from": 2012,
+      "year_to": 2020,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Transit",
+      "year_from": 2015,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Transit",
+      "year_from": 2019,
+      "year_to": 2026,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Transit Connect",
+      "year_from": 2010,
+      "year_to": 2020,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Transit Connect",
+      "year_from": 2014,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Transit Connect",
+      "year_from": 2019,
+      "year_to": 2023,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Windstar",
+      "year_from": 1999,
+      "year_to": 2003,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Windstar",
+      "year_from": 2001,
+      "year_to": 2003,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Genesis",
+      "model": "GV70",
+      "year_from": 2025,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Genesis",
+      "model": "GV80",
+      "year_from": 2022,
+      "year_to": 2024,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "GMC",
+      "model": "Acadia",
+      "year_from": 2007,
+      "year_to": 2015,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "GMC",
+      "model": "Acadia",
+      "year_from": 2021,
+      "year_to": 2023,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "GMC",
+      "model": "Canyon",
+      "year_from": 2015,
+      "year_to": 2022,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "GMC",
+      "model": "Canyon",
+      "year_from": 2015,
+      "year_to": 2021,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "GMC",
+      "model": "Canyon",
+      "year_from": 2023,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "GMC",
+      "model": "Savana",
+      "year_from": 2007,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "GMC",
+      "model": "Sierra",
+      "year_from": 2007,
+      "year_to": 2021,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "GMC",
+      "model": "Sierra",
+      "year_from": 2014,
+      "year_to": 2021,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "GMC",
+      "model": "Sierra",
+      "year_from": 2019,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year_from": 2020,
+      "year_to": 2022,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "GMC",
+      "model": "Sierra 2500 HD",
+      "year_from": 2020,
+      "year_to": 2022,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "GMC",
+      "model": "Sierra 3500 HD",
+      "year_from": 2021,
+      "year_to": 2022,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "GMC",
+      "model": "Terrain",
+      "year_from": 2010,
+      "year_to": 2022,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "GMC",
+      "model": "Terrain",
+      "year_from": 2010,
+      "year_to": 2019,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "GMC",
+      "model": "Terrain",
+      "year_from": 2010,
+      "year_to": 2021,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "GMC",
+      "model": "Terrain",
+      "year_from": 2018,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "GMC",
+      "model": "Yukon",
+      "year_from": 2006,
+      "year_to": 2021,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "GMC",
+      "model": "Yukon",
+      "year_from": 2014,
+      "year_to": 2018,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "GMC",
+      "model": "Yukon",
+      "year_from": 2021,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Honda",
+      "model": "Accord",
+      "year_from": 1996,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "Accord",
+      "year_from": 2003,
+      "year_to": 2014,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Honda",
+      "model": "Accord",
+      "year_from": 2013,
+      "year_to": 2015,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Honda",
+      "model": "Accord",
+      "year_from": 2016,
+      "year_to": 2017,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Honda",
+      "model": "Accord (Sedan)",
+      "year_from": 2008,
+      "year_to": 2012,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Honda",
+      "model": "Accord Crosstour",
+      "year_from": 2010,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "Accord Crosstour",
+      "year_from": 2013,
+      "year_to": 2015,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Honda",
+      "model": "Civic",
+      "year_from": 2001,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "Civic",
+      "year_from": 2006,
+      "year_to": 2011,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Honda",
+      "model": "Civic",
+      "year_from": 2013,
+      "year_to": 2015,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Honda",
+      "model": "Civic",
+      "year_from": 2016,
+      "year_to": 2021,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Honda",
+      "model": "Civic",
+      "year_from": 2022,
+      "year_to": 2024,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Honda",
+      "model": "CR V",
+      "year_from": 2002,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "CR V",
+      "year_from": 2014,
+      "year_to": 2016,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Honda",
+      "model": "CR V",
+      "year_from": 2023,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Honda",
+      "model": "CR Z",
+      "year_from": 2011,
+      "year_to": 2015,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "Element",
+      "year_from": 2003,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "Element",
+      "year_from": 2010,
+      "year_to": 2010,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Honda",
+      "model": "Fit",
+      "year_from": 2008,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "Fit",
+      "year_from": 2015,
+      "year_to": 2020,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Honda",
+      "model": "HR V",
+      "year_from": 2023,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Honda",
+      "model": "Insight",
+      "year_from": 2000,
+      "year_to": 2006,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "Insight",
+      "year_from": 2010,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "Odyssey",
+      "year_from": 1998,
+      "year_to": 2017,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "Odyssey",
+      "year_from": 2025,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Honda",
+      "model": "Pilot",
+      "year_from": 2003,
+      "year_to": 2015,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "Pilot",
+      "year_from": 2009,
+      "year_to": 2015,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Honda",
+      "model": "Pilot",
+      "year_from": 2023,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Honda",
+      "model": "Prelude",
+      "year_from": 1997,
+      "year_to": 2002,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "Ridgeline",
+      "year_from": 2005,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "Ridgeline",
+      "year_from": 2020,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Honda",
+      "model": "S2000",
+      "year_from": 2000,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "Type R",
+      "year_from": 2023,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Hummer",
+      "model": "H2",
+      "year_from": 2008,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Accent",
+      "year_from": 2009,
+      "year_to": 2011,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Elantra",
+      "year_from": 2020,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Palisade",
+      "year_from": 2020,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "year_from": 2007,
+      "year_to": 2012,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "year_from": 2015,
+      "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "year_from": 2024,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe XL",
+      "year_from": 2019,
+      "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Tucson",
+      "year_from": 2010,
+      "year_to": 2015,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Tucson",
+      "year_from": 2021,
+      "year_to": 2024,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Tucson",
+      "year_from": 2026,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Infiniti",
+      "model": "FX35",
+      "year_from": 2003,
+      "year_to": 2008,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Infiniti",
+      "model": "FX45",
+      "year_from": 2003,
+      "year_to": 2008,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Infiniti",
+      "model": "G35 Coupe",
+      "year_from": 2003,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Infiniti",
+      "model": "G35 Sedan",
+      "year_from": 2003,
+      "year_to": 2006,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Infiniti",
+      "model": "QX56",
+      "year_from": 2004,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "year_from": 1998,
+      "year_to": 2001,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "year_from": 2014,
+      "year_to": 2023,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "year_from": 2014,
+      "year_to": 2023,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "year_from": 2014,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Jeep",
+      "model": "Cherokee EV",
+      "year_from": 2024,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Jeep",
+      "model": "Commander",
+      "year_from": 2006,
+      "year_to": 2007,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Jeep",
+      "model": "Commander",
+      "year_from": 2006,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Jeep",
+      "model": "Compass",
+      "year_from": 2007,
+      "year_to": 2018,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Jeep",
+      "model": "Compass",
+      "year_from": 2007,
+      "year_to": 2016,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Jeep",
+      "model": "Compass",
+      "year_from": 2017,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Jeep",
+      "model": "Gladiator",
+      "year_from": 2020,
+      "year_to": 2025,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "year_from": 1998,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "year_from": 2005,
+      "year_to": 2007,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "year_from": 2008,
+      "year_to": 2013,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "year_from": 2011,
+      "year_to": 2022,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "year_from": 2024,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Jeep",
+      "model": "Grand Cherokee L",
+      "year_from": 2021,
+      "year_to": 2023,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Jeep",
+      "model": "Grand Wagoneer",
+      "year_from": 2021,
+      "year_to": 2023,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Jeep",
+      "model": "Liberty",
+      "year_from": 2002,
+      "year_to": 2012,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Jeep",
+      "model": "Liberty",
+      "year_from": 2008,
+      "year_to": 2012,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Jeep",
+      "model": "Patriot",
+      "year_from": 2007,
+      "year_to": 2018,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Jeep",
+      "model": "Patriot",
+      "year_from": 2007,
+      "year_to": 2016,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Jeep",
+      "model": "Renegade",
+      "year_from": 2015,
+      "year_to": 2023,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Jeep",
+      "model": "Wagoneer",
+      "year_from": 2021,
+      "year_to": 2023,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Jeep",
+      "model": "Wagoneer S EV",
+      "year_from": 2024,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Jeep",
+      "model": "Wrangler",
+      "year_from": 1998,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Jeep",
+      "model": "Wrangler",
+      "year_from": 2006,
+      "year_to": 2018,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Jeep",
+      "model": "Wrangler",
+      "year_from": 2018,
+      "year_to": 2025,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Kia",
+      "model": "Carnival MPV",
+      "year_from": 2024,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Kia",
+      "model": "Forte",
+      "year_from": 2019,
+      "year_to": 2021,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Kia",
+      "model": "Sorento",
+      "year_from": 2015,
+      "year_to": 2018,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Kia",
+      "model": "Sorento",
+      "year_from": 2021,
+      "year_to": 2023,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Kia",
+      "model": "Soul",
+      "year_from": 2018,
+      "year_to": 2022,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Kia",
+      "model": "Sportage",
+      "year_from": 2016,
+      "year_to": 2022,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Kia",
+      "model": "Sportage",
+      "year_from": 2025,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Lexus",
+      "model": "ES330",
+      "year_from": 2004,
+      "year_to": 2007,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Lexus",
+      "model": "ES330",
+      "year_from": 2004,
+      "year_to": 2006,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lexus",
+      "model": "GX470",
+      "year_from": 2003,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lexus",
+      "model": "LS430",
+      "year_from": 2001,
+      "year_to": 2003,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Lexus",
+      "model": "LS430",
+      "year_from": 2001,
+      "year_to": 2006,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lexus",
+      "model": "LX470",
+      "year_from": 2003,
+      "year_to": 2008,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lexus",
+      "model": "RX330",
+      "year_from": 2004,
+      "year_to": 2006,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Lexus",
+      "model": "RX330",
+      "year_from": 2004,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lexus",
+      "model": "RX350",
+      "year_from": 2004,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lexus",
+      "model": "RX350",
+      "year_from": 2007,
+      "year_to": 2009,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Lexus",
+      "model": "RX400h",
+      "year_from": 2004,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lexus",
+      "model": "RX400h",
+      "year_from": 2006,
+      "year_to": 2008,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Lexus",
+      "model": "RX450h",
+      "year_from": 2010,
+      "year_to": 2010,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Lexus",
+      "model": "SC430",
+      "year_from": 2002,
+      "year_to": 2008,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Lexus",
+      "model": "SC430",
+      "year_from": 2002,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lincoln",
+      "model": "Aviator",
+      "year_from": 2003,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lincoln",
+      "model": "Blackwood",
+      "year_from": 2002,
+      "year_to": 2002,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lincoln",
+      "model": "Continental",
+      "year_from": 1998,
+      "year_to": 2002,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lincoln",
+      "model": "Continental",
+      "year_from": 2017,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lincoln",
+      "model": "Corsair",
+      "year_from": 2020,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lincoln",
+      "model": "LS",
+      "year_from": 2003,
+      "year_to": 2006,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lincoln",
+      "model": "Mark LT",
+      "year_from": 2005,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lincoln",
+      "model": "Mark LT",
+      "year_from": 2011,
+      "year_to": 2014,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Lincoln",
+      "model": "MKC",
+      "year_from": 2014,
+      "year_to": 2016,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Lincoln",
+      "model": "MKC",
+      "year_from": 2014,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lincoln",
+      "model": "MKS",
+      "year_from": 2013,
+      "year_to": 2016,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Lincoln",
+      "model": "MKT",
+      "year_from": 2010,
+      "year_to": 2012,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lincoln",
+      "model": "MKT",
+      "year_from": 2013,
+      "year_to": 2020,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Lincoln",
+      "model": "MKX",
+      "year_from": 2007,
+      "year_to": 2015,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Lincoln",
+      "model": "MKX",
+      "year_from": 2011,
+      "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Lincoln",
+      "model": "MKX",
+      "year_from": 2011,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lincoln",
+      "model": "MKZ",
+      "year_from": 2011,
+      "year_to": 2017,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Lincoln",
+      "model": "MKZ",
+      "year_from": 2011,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lincoln",
+      "model": "Nautilus",
+      "year_from": 2019,
+      "year_to": 2020,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Lincoln",
+      "model": "Nautilus",
+      "year_from": 2020,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lincoln",
+      "model": "Nautilus",
+      "year_from": 2022,
+      "year_to": 2023,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Lincoln",
+      "model": "Navigator",
+      "year_from": 1998,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Lincoln",
+      "model": "Navigator",
+      "year_from": 2013,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Lincoln",
+      "model": "Navigator",
+      "year_from": 2014,
+      "year_to": 2017,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Lincoln",
+      "model": "Town Car",
+      "year_from": 1998,
+      "year_to": 2012,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "3",
+      "year_from": 2014,
+      "year_to": 2018,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "6",
+      "year_from": 2014,
+      "year_to": 2018,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "B Pickup",
+      "year_from": 1999,
+      "year_to": 2008,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX 3",
+      "year_from": 2021,
+      "year_to": 2024,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX 30",
+      "year_from": 2020,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX 5",
+      "year_from": 2020,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX 50",
+      "year_from": 2023,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX 7",
+      "year_from": 2007,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX 70",
+      "year_from": 2025,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX 9",
+      "year_from": 2007,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX 9",
+      "year_from": 2020,
+      "year_to": 2023,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX 90",
+      "year_from": 2024,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-30",
+      "year_from": 2020,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-50",
+      "year_from": 2023,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-7",
+      "year_from": 2007,
+      "year_to": 2009,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-70",
+      "year_from": 2025,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-9",
+      "year_from": 2007,
+      "year_to": 2009,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-90",
+      "year_from": 2024,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "Mazda 2",
+      "year_from": 2011,
+      "year_to": 2015,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "Mazda 3",
+      "year_from": 2004,
+      "year_to": 2015,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "Mazda 3",
+      "year_from": 2010,
+      "year_to": 2013,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Mazda",
+      "model": "Mazda 3",
+      "year_from": 2010,
+      "year_to": 2013,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "Mazda 3",
+      "year_from": 2019,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "Mazda 5",
+      "year_from": 2006,
+      "year_to": 2015,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "Mazda 6",
+      "year_from": 2003,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "Mazda 6",
+      "year_from": 2009,
+      "year_to": 2013,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX 30",
+      "year_from": 2021,
+      "year_to": 2023,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX 5 Miata",
+      "year_from": 2006,
+      "year_to": 2015,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX 5 Miata",
+      "year_from": 2006,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "MX-5 Miata",
+      "year_from": 2016,
+      "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "RX 8",
+      "year_from": 2004,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "Speed 3",
+      "year_from": 2007,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "Speed 3",
+      "year_from": 2010,
+      "year_to": 2013,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Mazda",
+      "model": "Tribute",
+      "year_from": 2001,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mercury",
+      "model": "Cougar",
+      "year_from": 1999,
+      "year_to": 2002,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mercury",
+      "model": "Grand Marquis",
+      "year_from": 1998,
+      "year_to": 2012,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mercury",
+      "model": "Marauder",
+      "year_from": 2003,
+      "year_to": 2006,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mercury",
+      "model": "Mariner",
+      "year_from": 2005,
+      "year_to": 2006,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Mercury",
+      "model": "Mariner",
+      "year_from": 2005,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mercury",
+      "model": "Milan",
+      "year_from": 2006,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mercury",
+      "model": "Montego",
+      "year_from": 2005,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mercury",
+      "model": "Monterey",
+      "year_from": 2004,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mercury",
+      "model": "Monterey",
+      "year_from": 2005,
+      "year_to": 2007,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Mercury",
+      "model": "Mountaineer",
+      "year_from": 1998,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mercury",
+      "model": "Mystique",
+      "year_from": 1997,
+      "year_to": 2000,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mercury",
+      "model": "Sable",
+      "year_from": 1996,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Eclipse Cross",
+      "year_from": 2024,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Lancer",
+      "year_from": 2010,
+      "year_to": 2017,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "year_from": 2007,
+      "year_to": 2026,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Outlander Sport",
+      "year_from": 2011,
+      "year_to": 2024,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Raider",
+      "year_from": 2006,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "350Z",
+      "year_from": 2003,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Altima",
+      "year_from": 2005,
+      "year_to": 2006,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Altima",
+      "year_from": 2013,
+      "year_to": 2015,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Altima",
+      "year_from": 2022,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Armada",
+      "year_from": 2004,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Armada",
+      "year_from": 2017,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Cube",
+      "year_from": 2009,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Frontier",
+      "year_from": 2006,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Frontier",
+      "year_from": 2021,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Juke",
+      "year_from": 2011,
+      "year_to": 2015,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Kicks",
+      "year_from": 2022,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Maxima",
+      "year_from": 2004,
+      "year_to": 2006,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Murano",
+      "year_from": 2003,
+      "year_to": 2008,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Murano",
+      "year_from": 2005,
+      "year_to": 2014,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Murano",
+      "year_from": 2019,
+      "year_to": 2024,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "NV",
+      "year_from": 2011,
+      "year_to": 2018,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "year_from": 2005,
+      "year_to": 2012,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "year_from": 2013,
+      "year_to": 2016,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "year_from": 2019,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Quest",
+      "year_from": 2004,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Rogue",
+      "year_from": 2008,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Rogue",
+      "year_from": 2022,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Sentra",
+      "year_from": 2007,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Sentra",
+      "year_from": 2020,
+      "year_to": 2020,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Sentra",
+      "year_from": 2023,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Titan",
+      "year_from": 2004,
+      "year_to": 2016,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Titan",
+      "year_from": 2019,
+      "year_to": 2024,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Versa",
+      "year_from": 2020,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "X Terra",
+      "year_from": 2005,
+      "year_to": 2012,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Z",
+      "year_from": 2023,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Oldsmobile",
+      "model": "Aurora",
+      "year_from": 2001,
+      "year_to": 2003,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Pontiac",
+      "model": "Aztek",
+      "year_from": 2001,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Pontiac",
+      "model": "Bonneville",
+      "year_from": 2000,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Pontiac",
+      "model": "G5",
+      "year_from": 2006,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Pontiac",
+      "model": "G6",
+      "year_from": 2005,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Pontiac",
+      "model": "Pursuit",
+      "year_from": 2006,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Pontiac",
+      "model": "Solstice",
+      "year_from": 2006,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Pontiac",
+      "model": "Torrent",
+      "year_from": 2006,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Porsche",
+      "model": "911",
+      "year_from": 1999,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Porsche",
+      "model": "911 Turbo",
+      "year_from": 1999,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Porsche",
+      "model": "912",
+      "year_from": 1999,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Porsche",
+      "model": "968",
+      "year_from": 1999,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Porsche",
+      "model": "Boxter",
+      "year_from": 1997,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Porsche",
+      "model": "Cayenne",
+      "year_from": 2003,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Porsche",
+      "model": "Cayman",
+      "year_from": 2006,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Porsche",
+      "model": "GT3",
+      "year_from": 2004,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "RAM",
+      "model": "1500",
+      "year_from": 2010,
+      "year_to": 2024,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "RAM",
+      "model": "1500",
+      "year_from": 2010,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "RAM",
+      "model": "1500",
+      "year_from": 2013,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "RAM",
+      "model": "2500",
+      "year_from": 2010,
+      "year_to": 2018,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "RAM",
+      "model": "2500",
+      "year_from": 2013,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "RAM",
+      "model": "3500",
+      "year_from": 2010,
+      "year_to": 2018,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "RAM",
+      "model": "3500",
+      "year_from": 2013,
+      "year_to": 2024,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "RAM",
+      "model": "4500",
+      "year_from": 2010,
+      "year_to": 2018,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "RAM",
+      "model": "4500",
+      "year_from": 2013,
+      "year_to": 2024,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "RAM",
+      "model": "5500",
+      "year_from": 2010,
+      "year_to": 2018,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "RAM",
+      "model": "5500",
+      "year_from": 2013,
+      "year_to": 2024,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "RAM",
+      "model": "Promaster",
+      "year_from": 2014,
+      "year_to": 2018,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "RAM",
+      "model": "Promaster",
+      "year_from": 2015,
+      "year_to": 2021,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "RAM",
+      "model": "Promaster",
+      "year_from": 2022,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "RAM",
+      "model": "ProMaster",
+      "year_from": 2022,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Saturn",
+      "model": "Aura",
+      "year_from": 2007,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Saturn",
+      "model": "Ion",
+      "year_from": 2003,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Saturn",
+      "model": "Outlook",
+      "year_from": 2007,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Saturn",
+      "model": "Sky",
+      "year_from": 2007,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Scion",
+      "model": "iA",
+      "year_from": 2016,
+      "year_to": 2016,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Scion",
+      "model": "IA",
+      "year_from": 2016,
+      "year_to": 2016,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Scion",
+      "model": "iQ",
+      "year_from": 2011,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Scion",
+      "model": "tC",
+      "year_from": 2005,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Scion",
+      "model": "tC",
+      "year_from": 2014,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Subaru",
+      "model": "Ascent",
+      "year_from": 2019,
+      "year_to": 2024,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "Ascent",
+      "year_from": 2022,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Subaru",
+      "model": "BRZ",
+      "year_from": 2024,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "year_from": 2019,
+      "year_to": 2023,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "year_from": 2024,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Subaru",
+      "model": "Forester",
+      "year_from": 2002,
+      "year_to": 2011,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "Forester",
+      "year_from": 2011,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Subaru",
+      "model": "Forester",
+      "year_from": 2014,
+      "year_to": 2024,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "Forester",
+      "year_from": 2025,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Subaru",
+      "model": "Impreza",
+      "year_from": 1999,
+      "year_to": 2009,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "Impreza",
+      "year_from": 2011,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Subaru",
+      "model": "Impreza",
+      "year_from": 2012,
+      "year_to": 2017,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "Impreza",
+      "year_from": 2019,
+      "year_to": 2023,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "Impreza",
+      "year_from": 2023,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Subaru",
+      "model": "Legacy",
+      "year_from": 2005,
+      "year_to": 2007,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "Legacy",
+      "year_from": 2010,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Subaru",
+      "model": "Legacy",
+      "year_from": 2015,
+      "year_to": 2017,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "Legacy",
+      "year_from": 2024,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Subaru",
+      "model": "Outback",
+      "year_from": 2005,
+      "year_to": 2007,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "Outback",
+      "year_from": 2010,
+      "year_to": 2013,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Subaru",
+      "model": "Outback",
+      "year_from": 2015,
+      "year_to": 2017,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "Outback",
+      "year_from": 2024,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Subaru",
+      "model": "Sti",
+      "year_from": 2008,
+      "year_to": 2010,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "Sti",
+      "year_from": 2011,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Subaru",
+      "model": "Sti",
+      "year_from": 2015,
+      "year_to": 2018,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "Tribeca",
+      "year_from": 2005,
+      "year_to": 2007,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "WRX",
+      "year_from": 2015,
+      "year_to": 2023,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "WRX",
+      "year_from": 2022,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Subaru",
+      "model": "XV Crosstrek",
+      "year_from": 2013,
+      "year_to": 2017,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "XV Crosstrek",
+      "year_from": 2019,
+      "year_to": 2023,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "XV Crosstrek",
+      "year_from": 2024,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Suzuki",
+      "model": "XL7",
+      "year_from": 2007,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "4 Runner",
+      "year_from": 2003,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "4 Runner",
+      "year_from": 2021,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
+      "model": "Avalon",
+      "year_from": 2005,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Camry",
+      "year_from": 2003,
+      "year_to": 2017,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Camry",
+      "year_from": 2012,
+      "year_to": 2014,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "Camry",
+      "year_from": 2014,
+      "year_to": 2017,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "Camry",
+      "year_from": 2018,
+      "year_to": 2024,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "Camry",
+      "year_from": 2025,
+      "year_to": 2027,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
+      "model": "Corolla",
+      "year_from": 2005,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Corolla",
+      "year_from": 2010,
+      "year_to": 2019,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "Corolla",
+      "year_from": 2020,
+      "year_to": 2026,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "Corolla",
+      "year_from": 2022,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
+      "model": "FJ Cruiser",
+      "year_from": 2007,
+      "year_to": 2014,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "FJ Cruiser",
+      "year_from": 2007,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Grand Highlander",
+      "year_from": 2024,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
+      "model": "Highlander",
+      "year_from": 2004,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Highlander",
+      "year_from": 2008,
+      "year_to": 2013,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "Highlander",
+      "year_from": 2011,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Highlander",
+      "year_from": 2024,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "year_from": 2003,
+      "year_to": 2009,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "year_from": 2003,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "year_from": 2024,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
+      "model": "Matrix",
+      "year_from": 2005,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Prius C",
+      "year_from": 2016,
+      "year_to": 2016,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Prius C",
+      "year_from": 2018,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "RAV4",
+      "year_from": 2005,
+      "year_to": 2018,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "RAV4",
+      "year_from": 2019,
+      "year_to": 2025,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "RAV4",
+      "year_from": 2019,
+      "year_to": 2024,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "RAV4",
+      "year_from": 2019,
+      "year_to": 2025,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
+      "model": "Sequoia",
+      "year_from": 2008,
+      "year_to": 2018,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "Sequoia",
+      "year_from": 2008,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Sequoia",
+      "year_from": 2022,
+      "year_to": 2022,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
+      "model": "Sienna",
+      "year_from": 2004,
+      "year_to": 2020,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "Sienna",
+      "year_from": 2004,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Solara",
+      "year_from": 2004,
+      "year_to": 2009,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Tacoma",
+      "year_from": 2005,
+      "year_to": 2015,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "Tacoma",
+      "year_from": 2005,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Tacoma",
+      "year_from": 2021,
+      "year_to": 2023,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
+      "model": "Tundra",
+      "year_from": 2007,
+      "year_to": 2018,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "Tundra",
+      "year_from": 2007,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Tundra",
+      "year_from": 2021,
+      "year_to": 2021,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
+      "model": "Venza",
+      "year_from": 2009,
+      "year_to": 2016,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Venza",
+      "year_from": 2011,
+      "year_to": 2015,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "Venza",
+      "year_from": 2021,
+      "year_to": 2024,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
+      "model": "Yaris",
+      "year_from": 2007,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Yaris",
+      "year_from": 2019,
+      "year_to": 2020,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
+      "model": "Yaris IA",
+      "year_from": 2017,
+      "year_to": 2018,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Beetle",
+      "year_from": 1998,
+      "year_to": 2016,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Beetle",
+      "year_from": 2012,
+      "year_to": 2016,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Cabrio",
+      "year_from": 1998,
+      "year_to": 1999,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "CC",
+      "year_from": 2009,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "CC",
+      "year_from": 2011,
+      "year_to": 2014,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Eos",
+      "year_from": 2007,
+      "year_to": 2015,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Eos",
+      "year_from": 2007,
+      "year_to": 2015,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Eurovan",
+      "year_from": 1998,
+      "year_to": 1999,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Gli",
+      "year_from": 2008,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year_from": 2000,
+      "year_to": 2016,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year_from": 2011,
+      "year_to": 2015,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "GTI",
+      "year_from": 2000,
+      "year_to": 2016,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "GTI",
+      "year_from": 2009,
+      "year_to": 2015,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "year_from": 2000,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "year_from": 2005,
+      "year_to": 2016,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Passat",
+      "year_from": 2009,
+      "year_to": 2019,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Passat",
+      "year_from": 2011,
+      "year_to": 2015,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Passat Sedan",
+      "year_from": 2001,
+      "year_to": 2008,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Rabbit",
+      "year_from": 2006,
+      "year_to": 2009,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Rabbit",
+      "year_from": 2006,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Routan",
+      "year_from": 2009,
+      "year_to": 2012,
+      "key_type": "Fobik key"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Routan",
+      "year_from": 2009,
+      "year_to": 2012,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "year_from": 2010,
+      "year_to": 2014,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Touareg",
+      "year_from": 2011,
+      "year_to": 2014,
+      "key_type": "Flip key with remote"
+    }
+  ]
+}
