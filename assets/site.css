@@ -157,8 +157,11 @@ a { color: inherit; }
    With five nav items the nav is 619px, so the header needs ~896px; the
    sixth item ("For Shops") pushed it to 712px/~990px, and that page was
    later merged into /automotive/#trade so we're back to five.
+   FAQ is the sixth item now: the nav measures 673px and the header needs
+   ~950px, so the breakpoint is 1000px again (the Call / Text bar below
+   uses the same one).
    Re-measure if you add a nav item or resize the logo — these are coupled. */
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .site-nav-links { display: none; }
   .site-nav .site-nav-cta { display: none; }
   .site-menu-btn { display: block; }
@@ -243,7 +246,7 @@ a { color: inherit; }
 .site-quickbar { display: none; }
 
 /* Same breakpoint as the hamburger menu above. */
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   body { padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
 
   .site-quickbar {
