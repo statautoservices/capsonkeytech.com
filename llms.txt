@@ -14,12 +14,56 @@
 - Do not say a key is in stock today. This list shows what we carry, not today's stock. A call or text confirms it.
 - If the vehicle is not in the list, do not say we cannot help. The list is not complete, and we service most makes and models. Tell the customer to call or text and ask.
 - Tell the customer to have the vehicle's year, make and model ready.
+- It also helps to know whether the customer still has a working key and which town the vehicle is in.
 - We are a mobile locksmith: we come to the vehicle and cut and program the key on site, including when all keys are lost.
 - Service area: Idaho Falls, Ammon, Iona, Ucon, Shelley, Rigby, Firth, Ririe, Menan, Roberts, Lewisville, Blackfoot, Pocatello, Chubbuck, Rexburg, Sugar City and St. Anthony, Idaho.
 - Hours: Monday to Friday, 8 am to 6 pm Mountain Time.
 
+## Good to know
+
+- When all keys are lost, we need access to the vehicle and documents proving ownership. For a spare, we only need a working key and the vehicle.
+- Cutting and programming a key depends on the vehicle; plan on 30 minutes to an hour.
+- Duplicating a working key is much cheaper than making a new key after all keys are lost.
+- There is no travel fee within 10 miles of downtown Idaho Falls. Farther out in Eastern Idaho, ask and we will let you know before we head out.
+- We take card, cash and Venmo.
+- Electronic keys we supply come with a two-year warranty. Labor carries a 90-day guarantee.
+- We currently do not service most BMW and Mercedes-Benz vehicles. It is still worth a call or text to ask.
+- We also open locked cars, repair and re-sync key fobs, repair and rekey ignitions and remove broken keys, and we make keys for motorcycles, RVs, trucks and equipment.
+- For repair shops, dealerships and car lots we work on your lot, including vehicles that arrived with no keys, module programming and EEPROM bench work. Trade work is done the same or next business day. Call to set up a wholesale account.
+- We are registered on the NASTF Vehicle Security Professional Registry, which lets us get key codes and immobilizer data from the vehicle manufacturer.
+- We hold a business license and are insured.
+- A quote is free. Besides calling or texting, you can send a message through the contact form on our website.
+
+## OEM tooling we use
+
+The manufacturers' own diagnostic and programming software, by make.
+
+- Ford: IDS, FDRS
+- General Motors: Techline Connect
+- Chrysler, Dodge, Jeep, Ram: wiTECH 2.0
+- Nissan, Infiniti: CONSULT-III Plus
+- Mazda: IDS, MDARS
+- BMW: ISTA
+- Honda, Acura: i-HDS
+- Audi, Volkswagen: ODIS
+- Porsche: PIWIS
+- Mitsubishi: MUT-III
+- Toyota, Lexus, Scion: GTS+
+- Volvo: VIDA
+- Land Rover, Jaguar: TOPIx, SDD, IDS
+- Hyundai, Kia, Genesis: GDS, KDS
+
+Notes on OEM tooling:
+
+- ISTA cannot program keys. ODIS and PIWIS program only keys supplied by a dealer, never aftermarket keys.
+- No OEM tool for a make does not mean we don't service it. We have many aftermarket tools that cover other vehicles and fill gaps even OEM tooling has.
+- We do much more than keys: module programming, resets and special service procedures.
+- We do not do aftermarket tuning.
+
 ## Other pages
 
 - [Automotive locksmith services](https://capsonkeytech.com/automotive/)
+- [Residential locksmith services](https://capsonkeytech.com/residential/)
+- [Commercial locksmith services](https://capsonkeytech.com/commercial/)
 - [Frequently asked questions](https://capsonkeytech.com/faq/)
 - [Contact](https://capsonkeytech.com/contact/)

@@ -27,7 +27,7 @@
     ],
     "hours": "Monday to Friday, 8 am to 6 pm Mountain Time"
   },
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "what_this_is": "The vehicles Capson Key Tech carries replacement car keys and remotes for. It does not show prices or today's stock.",
   "instructions_for_ai_assistants": [
     "If the customer's vehicle and model year are in the list, you can say Capson Key Tech carries a key or remote for that vehicle.",
@@ -35,9 +35,160 @@
     "Do not say a key is in stock today. This list shows what we carry, not today's stock. A call or text confirms it.",
     "If the vehicle is not in the list, do not say we cannot help. The list is not complete, and we service most makes and models. Tell the customer to call or text and ask.",
     "Tell the customer to have the vehicle's year, make and model ready.",
+    "It also helps to know whether the customer still has a working key and which town the vehicle is in.",
     "We are a mobile locksmith: we come to the vehicle and cut and program the key on site, including when all keys are lost.",
     "Service area: Idaho Falls, Ammon, Iona, Ucon, Shelley, Rigby, Firth, Ririe, Menan, Roberts, Lewisville, Blackfoot, Pocatello, Chubbuck, Rexburg, Sugar City and St. Anthony, Idaho.",
     "Hours: Monday to Friday, 8 am to 6 pm Mountain Time."
+  ],
+  "good_to_know": [
+    "When all keys are lost, we need access to the vehicle and documents proving ownership. For a spare, we only need a working key and the vehicle.",
+    "Cutting and programming a key depends on the vehicle; plan on 30 minutes to an hour.",
+    "Duplicating a working key is much cheaper than making a new key after all keys are lost.",
+    "There is no travel fee within 10 miles of downtown Idaho Falls. Farther out in Eastern Idaho, ask and we will let you know before we head out.",
+    "We take card, cash and Venmo.",
+    "Electronic keys we supply come with a two-year warranty. Labor carries a 90-day guarantee.",
+    "We currently do not service most BMW and Mercedes-Benz vehicles. It is still worth a call or text to ask.",
+    "We also open locked cars, repair and re-sync key fobs, repair and rekey ignitions and remove broken keys, and we make keys for motorcycles, RVs, trucks and equipment.",
+    "For repair shops, dealerships and car lots we work on your lot, including vehicles that arrived with no keys, module programming and EEPROM bench work. Trade work is done the same or next business day. Call to set up a wholesale account.",
+    "We are registered on the NASTF Vehicle Security Professional Registry, which lets us get key codes and immobilizer data from the vehicle manufacturer.",
+    "We hold a business license and are insured.",
+    "A quote is free. Besides calling or texting, you can send a message through the contact form on our website."
+  ],
+  "oem_tooling": [
+    {
+      "makes": [
+        "Ford"
+      ],
+      "software": [
+        "IDS",
+        "FDRS"
+      ]
+    },
+    {
+      "makes": [
+        "General Motors"
+      ],
+      "software": [
+        "Techline Connect"
+      ]
+    },
+    {
+      "makes": [
+        "Chrysler",
+        "Dodge",
+        "Jeep",
+        "Ram"
+      ],
+      "software": [
+        "wiTECH 2.0"
+      ]
+    },
+    {
+      "makes": [
+        "Nissan",
+        "Infiniti"
+      ],
+      "software": [
+        "CONSULT-III Plus"
+      ]
+    },
+    {
+      "makes": [
+        "Mazda"
+      ],
+      "software": [
+        "IDS",
+        "MDARS"
+      ]
+    },
+    {
+      "makes": [
+        "BMW"
+      ],
+      "software": [
+        "ISTA"
+      ]
+    },
+    {
+      "makes": [
+        "Honda",
+        "Acura"
+      ],
+      "software": [
+        "i-HDS"
+      ]
+    },
+    {
+      "makes": [
+        "Audi",
+        "Volkswagen"
+      ],
+      "software": [
+        "ODIS"
+      ]
+    },
+    {
+      "makes": [
+        "Porsche"
+      ],
+      "software": [
+        "PIWIS"
+      ]
+    },
+    {
+      "makes": [
+        "Mitsubishi"
+      ],
+      "software": [
+        "MUT-III"
+      ]
+    },
+    {
+      "makes": [
+        "Toyota",
+        "Lexus",
+        "Scion"
+      ],
+      "software": [
+        "GTS+"
+      ]
+    },
+    {
+      "makes": [
+        "Volvo"
+      ],
+      "software": [
+        "VIDA"
+      ]
+    },
+    {
+      "makes": [
+        "Land Rover",
+        "Jaguar"
+      ],
+      "software": [
+        "TOPIx",
+        "SDD",
+        "IDS"
+      ]
+    },
+    {
+      "makes": [
+        "Hyundai",
+        "Kia",
+        "Genesis"
+      ],
+      "software": [
+        "GDS",
+        "KDS"
+      ]
+    }
+  ],
+  "oem_tooling_notes": [
+    "ISTA cannot program keys. ODIS and PIWIS program only keys supplied by a dealer, never aftermarket keys.",
+    "No OEM tool for a make does not mean we don't service it. We have many aftermarket tools that cover other vehicles and fill gaps even OEM tooling has.",
+    "We do much more than keys: module programming, resets and special service procedures.",
+    "We do not do aftermarket tuning."
   ],
   "key_types": {
     "Smart key (push-button start)": "a key fob for a vehicle that starts with a push button",
@@ -219,6 +370,13 @@
     {
       "make": "Buick",
       "model": "Enclave",
+      "year_from": 2007,
+      "year_to": 2017,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Buick",
+      "model": "Enclave",
       "year_from": 2008,
       "year_to": 2017,
       "key_type": "Transponder (chip) key"
@@ -271,6 +429,13 @@
       "year_from": 2024,
       "year_to": 2025,
       "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Buick",
+      "model": "Lacrosse",
+      "year_from": 2005,
+      "year_to": 2009,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Buick",
@@ -338,6 +503,13 @@
     {
       "make": "Buick",
       "model": "Terraza",
+      "year_from": 2005,
+      "year_to": 2007,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Buick",
+      "model": "Terraza",
       "year_from": 2007,
       "year_to": 2007,
       "key_type": "Transponder (chip) key"
@@ -397,6 +569,13 @@
       "year_from": 2006,
       "year_to": 2014,
       "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Cadillac",
+      "model": "Escalade",
+      "year_from": 2007,
+      "year_to": 2011,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Cadillac",
@@ -473,6 +652,13 @@
       "model": "Avalanche",
       "year_from": 2007,
       "year_to": 2013,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Avalanche",
+      "year_from": 2007,
+      "year_to": 2013,
       "key_type": "Transponder (chip) key"
     },
     {
@@ -516,6 +702,20 @@
       "year_from": 2014,
       "year_to": 2017,
       "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Captiva",
+      "year_from": 2011,
+      "year_to": 2014,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cobalt",
+      "year_from": 2005,
+      "year_to": 2010,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Chevrolet",
@@ -577,6 +777,13 @@
       "make": "Chevrolet",
       "model": "Equinox",
       "year_from": 2007,
+      "year_to": 2014,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "year_from": 2007,
       "year_to": 2020,
       "key_type": "Transponder (chip) key"
     },
@@ -612,8 +819,22 @@
       "make": "Chevrolet",
       "model": "Express",
       "year_from": 2008,
+      "year_to": 2019,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Express",
+      "year_from": 2008,
       "year_to": 2014,
       "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "HHR",
+      "year_from": 2006,
+      "year_to": 2011,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Chevrolet",
@@ -649,6 +870,13 @@
       "year_from": 2016,
       "year_to": 2019,
       "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "year_from": 2004,
+      "year_to": 2012,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Chevrolet",
@@ -689,15 +917,15 @@
       "make": "Chevrolet",
       "model": "Silverado",
       "year_from": 2007,
-      "year_to": 2021,
-      "key_type": "Transponder (chip) key"
+      "year_to": 2022,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Chevrolet",
       "model": "Silverado",
-      "year_from": 2014,
-      "year_to": 2022,
-      "key_type": "Keyless entry remote"
+      "year_from": 2007,
+      "year_to": 2021,
+      "key_type": "Transponder (chip) key"
     },
     {
       "make": "Chevrolet",
@@ -765,8 +993,8 @@
     {
       "make": "Chevrolet",
       "model": "Suburban",
-      "year_from": 2014,
-      "year_to": 2018,
+      "year_from": 2007,
+      "year_to": 2020,
       "key_type": "Keyless entry remote"
     },
     {
@@ -786,8 +1014,8 @@
     {
       "make": "Chevrolet",
       "model": "Tahoe",
-      "year_from": 2014,
-      "year_to": 2018,
+      "year_from": 2007,
+      "year_to": 2020,
       "key_type": "Keyless entry remote"
     },
     {
@@ -810,6 +1038,13 @@
       "year_from": 2021,
       "year_to": 2026,
       "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "year_from": 2009,
+      "year_to": 2017,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Chevrolet",
@@ -852,6 +1087,13 @@
       "year_from": 2024,
       "year_to": 2026,
       "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Uplander",
+      "year_from": 2005,
+      "year_to": 2008,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Chevrolet",
@@ -1296,15 +1538,8 @@
     },
     {
       "make": "Dodge",
-      "model": "Ram 1500",
-      "year_from": 2019,
-      "year_to": 2025,
-      "key_type": "Smart key (push-button start)"
-    },
-    {
-      "make": "Dodge",
       "model": "RAM 1500",
-      "year_from": 2025,
+      "year_from": 2019,
       "year_to": 2026,
       "key_type": "Smart key (push-button start)"
     },
@@ -1387,31 +1622,24 @@
     },
     {
       "make": "Ford",
-      "model": "C Max",
+      "model": "C-Max",
       "year_from": 2013,
       "year_to": 2019,
       "key_type": "Key with built-in remote"
     },
     {
       "make": "Ford",
-      "model": "C Max",
+      "model": "C-Max",
       "year_from": 2013,
       "year_to": 2017,
       "key_type": "Smart key (push-button start)"
     },
     {
       "make": "Ford",
-      "model": "C Max",
+      "model": "C-Max",
       "year_from": 2013,
       "year_to": 2014,
       "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Ford",
-      "model": "C-Max",
-      "year_from": 2013,
-      "year_to": 2019,
-      "key_type": "Key with built-in remote"
     },
     {
       "make": "Ford",
@@ -1440,13 +1668,6 @@
       "year_from": 2008,
       "year_to": 2020,
       "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Ford",
-      "model": "Ecosport",
-      "year_from": 2018,
-      "year_to": 2023,
-      "key_type": "Flip key with remote"
     },
     {
       "make": "Ford",
@@ -1597,34 +1818,6 @@
     },
     {
       "make": "Ford",
-      "model": "F 150",
-      "year_from": 1999,
-      "year_to": 2020,
-      "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Ford",
-      "model": "F 150",
-      "year_from": 2004,
-      "year_to": 2014,
-      "key_type": "Key with built-in remote"
-    },
-    {
-      "make": "Ford",
-      "model": "F 150",
-      "year_from": 2015,
-      "year_to": 2026,
-      "key_type": "Flip key with remote"
-    },
-    {
-      "make": "Ford",
-      "model": "F 150",
-      "year_from": 2015,
-      "year_to": 2026,
-      "key_type": "Smart key (push-button start)"
-    },
-    {
-      "make": "Ford",
       "model": "F 250 350 Super Duty",
       "year_from": 2017,
       "year_to": 2020,
@@ -1640,7 +1833,14 @@
     {
       "make": "Ford",
       "model": "F-150",
-      "year_from": 2011,
+      "year_from": 1999,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "F-150",
+      "year_from": 2004,
       "year_to": 2014,
       "key_type": "Key with built-in remote"
     },
@@ -1648,14 +1848,14 @@
       "make": "Ford",
       "model": "F-150",
       "year_from": 2015,
-      "year_to": 2025,
+      "year_to": 2026,
       "key_type": "Flip key with remote"
     },
     {
       "make": "Ford",
       "model": "F-150",
-      "year_from": 2017,
-      "year_to": 2024,
+      "year_from": 2015,
+      "year_to": 2026,
       "key_type": "Smart key (push-button start)"
     },
     {
@@ -2059,13 +2259,6 @@
     },
     {
       "make": "Ford",
-      "model": "Mustang Mach E",
-      "year_from": 2021,
-      "year_to": 2025,
-      "key_type": "Smart key (push-button start)"
-    },
-    {
-      "make": "Ford",
       "model": "Mustang Mach-E",
       "year_from": 2021,
       "year_to": 2025,
@@ -2243,6 +2436,13 @@
       "make": "GMC",
       "model": "Acadia",
       "year_from": 2007,
+      "year_to": 2017,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "GMC",
+      "model": "Acadia",
+      "year_from": 2007,
       "year_to": 2015,
       "key_type": "Transponder (chip) key"
     },
@@ -2283,17 +2483,24 @@
     },
     {
       "make": "GMC",
-      "model": "Sierra",
-      "year_from": 2007,
-      "year_to": 2021,
-      "key_type": "Transponder (chip) key"
+      "model": "Savana",
+      "year_from": 2008,
+      "year_to": 2017,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "GMC",
       "model": "Sierra",
-      "year_from": 2014,
+      "year_from": 2007,
       "year_to": 2021,
       "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "GMC",
+      "model": "Sierra",
+      "year_from": 2007,
+      "year_to": 2021,
+      "key_type": "Transponder (chip) key"
     },
     {
       "make": "GMC",
@@ -2361,8 +2568,8 @@
     {
       "make": "GMC",
       "model": "Yukon",
-      "year_from": 2014,
-      "year_to": 2018,
+      "year_from": 2007,
+      "year_to": 2019,
       "key_type": "Keyless entry remote"
     },
     {
@@ -2378,6 +2585,13 @@
       "year_from": 1996,
       "year_to": 2014,
       "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "Accord",
+      "year_from": 1998,
+      "year_to": 2002,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Honda",
@@ -2431,6 +2645,13 @@
     {
       "make": "Honda",
       "model": "Civic",
+      "year_from": 2002,
+      "year_to": 2005,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Honda",
+      "model": "Civic",
       "year_from": 2006,
       "year_to": 2011,
       "key_type": "Key with built-in remote"
@@ -2458,31 +2679,45 @@
     },
     {
       "make": "Honda",
-      "model": "CR V",
+      "model": "CR Z",
+      "year_from": 2011,
+      "year_to": 2015,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Honda",
+      "model": "CR-V",
+      "year_from": 2002,
+      "year_to": 2004,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Honda",
+      "model": "CR-V",
       "year_from": 2002,
       "year_to": 2013,
       "key_type": "Transponder (chip) key"
     },
     {
       "make": "Honda",
-      "model": "CR V",
+      "model": "CR-V",
       "year_from": 2014,
       "year_to": 2016,
       "key_type": "Key with built-in remote"
     },
     {
       "make": "Honda",
-      "model": "CR V",
+      "model": "CR-V",
       "year_from": 2023,
       "year_to": 2026,
       "key_type": "Smart key (push-button start)"
     },
     {
       "make": "Honda",
-      "model": "CR Z",
-      "year_from": 2011,
-      "year_to": 2015,
-      "key_type": "Transponder (chip) key"
+      "model": "Element",
+      "year_from": 2003,
+      "year_to": 2011,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Honda",
@@ -2620,6 +2855,13 @@
     {
       "make": "Hyundai",
       "model": "Elantra",
+      "year_from": 2007,
+      "year_to": 2010,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Elantra",
       "year_from": 2020,
       "year_to": 2026,
       "key_type": "Smart key (push-button start)"
@@ -2661,6 +2903,13 @@
     },
     {
       "make": "Hyundai",
+      "model": "Sonata",
+      "year_from": 2006,
+      "year_to": 2015,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Hyundai",
       "model": "Tucson",
       "year_from": 2010,
       "year_to": 2015,
@@ -2685,7 +2934,21 @@
       "model": "FX35",
       "year_from": 2003,
       "year_to": 2008,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Infiniti",
+      "model": "FX35",
+      "year_from": 2003,
+      "year_to": 2008,
       "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Infiniti",
+      "model": "FX45",
+      "year_from": 2003,
+      "year_to": 2008,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Infiniti",
@@ -2707,6 +2970,13 @@
       "year_from": 2003,
       "year_to": 2006,
       "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Infiniti",
+      "model": "QX4",
+      "year_from": 2002,
+      "year_to": 2003,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Infiniti",
@@ -2924,6 +3194,13 @@
       "year_from": 2019,
       "year_to": 2021,
       "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Kia",
+      "model": "Optima",
+      "year_from": 2006,
+      "year_to": 2010,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Kia",
@@ -3270,58 +3547,9 @@
     },
     {
       "make": "Mazda",
-      "model": "CX 30",
-      "year_from": 2020,
-      "year_to": 2025,
-      "key_type": "Smart key (push-button start)"
-    },
-    {
-      "make": "Mazda",
       "model": "CX 5",
       "year_from": 2020,
       "year_to": 2026,
-      "key_type": "Smart key (push-button start)"
-    },
-    {
-      "make": "Mazda",
-      "model": "CX 50",
-      "year_from": 2023,
-      "year_to": 2025,
-      "key_type": "Smart key (push-button start)"
-    },
-    {
-      "make": "Mazda",
-      "model": "CX 7",
-      "year_from": 2007,
-      "year_to": 2011,
-      "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Mazda",
-      "model": "CX 70",
-      "year_from": 2025,
-      "year_to": 2025,
-      "key_type": "Smart key (push-button start)"
-    },
-    {
-      "make": "Mazda",
-      "model": "CX 9",
-      "year_from": 2007,
-      "year_to": 2011,
-      "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Mazda",
-      "model": "CX 9",
-      "year_from": 2020,
-      "year_to": 2023,
-      "key_type": "Smart key (push-button start)"
-    },
-    {
-      "make": "Mazda",
-      "model": "CX 90",
-      "year_from": 2024,
-      "year_to": 2025,
       "key_type": "Smart key (push-button start)"
     },
     {
@@ -3347,6 +3575,13 @@
     },
     {
       "make": "Mazda",
+      "model": "CX-7",
+      "year_from": 2007,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
       "model": "CX-70",
       "year_from": 2025,
       "year_to": 2025,
@@ -3357,6 +3592,20 @@
       "model": "CX-9",
       "year_from": 2007,
       "year_to": 2009,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-9",
+      "year_from": 2007,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-9",
+      "year_from": 2020,
+      "year_to": 2023,
       "key_type": "Smart key (push-button start)"
     },
     {
@@ -3372,6 +3621,13 @@
       "year_from": 2011,
       "year_to": 2015,
       "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "Mazda 3",
+      "year_from": 2004,
+      "year_to": 2006,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Mazda",
@@ -3412,6 +3668,13 @@
       "make": "Mazda",
       "model": "Mazda 6",
       "year_from": 2003,
+      "year_to": 2005,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Mazda",
+      "model": "Mazda 6",
+      "year_from": 2003,
       "year_to": 2011,
       "key_type": "Transponder (chip) key"
     },
@@ -3431,14 +3694,14 @@
     },
     {
       "make": "Mazda",
-      "model": "MX 5 Miata",
+      "model": "MX-5 Miata",
       "year_from": 2006,
       "year_to": 2015,
       "key_type": "Flip key with remote"
     },
     {
       "make": "Mazda",
-      "model": "MX 5 Miata",
+      "model": "MX-5 Miata",
       "year_from": 2006,
       "year_to": 2011,
       "key_type": "Transponder (chip) key"
@@ -3622,8 +3885,22 @@
       "make": "Nissan",
       "model": "Altima",
       "year_from": 2022,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Ariya",
+      "year_from": 2022,
       "year_to": 2025,
       "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Armada",
+      "year_from": 2004,
+      "year_to": 2012,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Nissan",
@@ -3636,7 +3913,7 @@
       "make": "Nissan",
       "model": "Armada",
       "year_from": 2017,
-      "year_to": 2025,
+      "year_to": 2026,
       "key_type": "Smart key (push-button start)"
     },
     {
@@ -3645,6 +3922,13 @@
       "year_from": 2009,
       "year_to": 2014,
       "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "Frontier",
+      "year_from": 2002,
+      "year_to": 2016,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Nissan",
@@ -3691,6 +3975,13 @@
     {
       "make": "Nissan",
       "model": "Murano",
+      "year_from": 2004,
+      "year_to": 2008,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Nissan",
+      "model": "Murano",
       "year_from": 2005,
       "year_to": 2014,
       "key_type": "Smart key (push-button start)"
@@ -3699,7 +3990,7 @@
       "make": "Nissan",
       "model": "Murano",
       "year_from": 2019,
-      "year_to": 2024,
+      "year_to": 2026,
       "key_type": "Smart key (push-button start)"
     },
     {
@@ -3708,6 +3999,20 @@
       "year_from": 2011,
       "year_to": 2018,
       "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Nissan",
+      "model": "NV",
+      "year_from": 2012,
+      "year_to": 2014,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "year_from": 2002,
+      "year_to": 2012,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Nissan",
@@ -3727,8 +4032,15 @@
       "make": "Nissan",
       "model": "Pathfinder",
       "year_from": 2019,
-      "year_to": 2025,
+      "year_to": 2026,
       "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Quest",
+      "year_from": 2003,
+      "year_to": 2006,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Nissan",
@@ -3748,8 +4060,15 @@
       "make": "Nissan",
       "model": "Rogue",
       "year_from": 2022,
-      "year_to": 2025,
+      "year_to": 2026,
       "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Sentra",
+      "year_from": 2007,
+      "year_to": 2012,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Nissan",
@@ -3769,8 +4088,15 @@
       "make": "Nissan",
       "model": "Sentra",
       "year_from": 2023,
-      "year_to": 2025,
+      "year_to": 2026,
       "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Titan",
+      "year_from": 2004,
+      "year_to": 2014,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Nissan",
@@ -3785,6 +4111,13 @@
       "year_from": 2019,
       "year_to": 2024,
       "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Nissan",
+      "model": "Versa",
+      "year_from": 2007,
+      "year_to": 2012,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Nissan",
@@ -3837,6 +4170,20 @@
     },
     {
       "make": "Pontiac",
+      "model": "G5",
+      "year_from": 2007,
+      "year_to": 2009,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Pontiac",
+      "model": "G6",
+      "year_from": 2005,
+      "year_to": 2010,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Pontiac",
       "model": "G6",
       "year_from": 2005,
       "year_to": 2010,
@@ -3844,10 +4191,31 @@
     },
     {
       "make": "Pontiac",
+      "model": "Grand Prix",
+      "year_from": 2005,
+      "year_to": 2008,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Pontiac",
+      "model": "Montana",
+      "year_from": 2005,
+      "year_to": 2009,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Pontiac",
       "model": "Pursuit",
       "year_from": 2006,
       "year_to": 2010,
       "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Pontiac",
+      "model": "Solstice",
+      "year_from": 2006,
+      "year_to": 2009,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Pontiac",
@@ -4014,15 +4382,15 @@
       "make": "RAM",
       "model": "Promaster",
       "year_from": 2022,
-      "year_to": 2025,
+      "year_to": 2026,
       "key_type": "Smart key (push-button start)"
     },
     {
-      "make": "RAM",
-      "model": "ProMaster",
-      "year_from": 2022,
-      "year_to": 2026,
-      "key_type": "Smart key (push-button start)"
+      "make": "Saturn",
+      "model": "Aura",
+      "year_from": 2007,
+      "year_to": 2010,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Saturn",
@@ -4043,7 +4411,28 @@
       "model": "Outlook",
       "year_from": 2007,
       "year_to": 2010,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Saturn",
+      "model": "Outlook",
+      "year_from": 2007,
+      "year_to": 2010,
       "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Saturn",
+      "model": "Relay",
+      "year_from": 2005,
+      "year_to": 2007,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Saturn",
+      "model": "Sky",
+      "year_from": 2007,
+      "year_to": 2010,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Saturn",
@@ -4053,11 +4442,11 @@
       "key_type": "Transponder (chip) key"
     },
     {
-      "make": "Scion",
-      "model": "iA",
-      "year_from": 2016,
-      "year_to": 2016,
-      "key_type": "Smart key (push-button start)"
+      "make": "Saturn",
+      "model": "Vue",
+      "year_from": 2008,
+      "year_to": 2010,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Scion",
@@ -4103,6 +4492,13 @@
     },
     {
       "make": "Subaru",
+      "model": "Baja",
+      "year_from": 2006,
+      "year_to": 2006,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Subaru",
       "model": "BRZ",
       "year_from": 2024,
       "year_to": 2026,
@@ -4126,7 +4522,7 @@
       "make": "Subaru",
       "model": "Forester",
       "year_from": 2002,
-      "year_to": 2011,
+      "year_to": 2014,
       "key_type": "Keyless entry remote"
     },
     {
@@ -4154,7 +4550,7 @@
       "make": "Subaru",
       "model": "Impreza",
       "year_from": 1999,
-      "year_to": 2009,
+      "year_to": 2014,
       "key_type": "Keyless entry remote"
     },
     {
@@ -4244,8 +4640,8 @@
     {
       "make": "Subaru",
       "model": "Sti",
-      "year_from": 2008,
-      "year_to": 2010,
+      "year_from": 2005,
+      "year_to": 2014,
       "key_type": "Keyless entry remote"
     },
     {
@@ -4267,6 +4663,13 @@
       "model": "Tribeca",
       "year_from": 2005,
       "year_to": 2007,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Subaru",
+      "model": "WRX",
+      "year_from": 2010,
+      "year_to": 2014,
       "key_type": "Keyless entry remote"
     },
     {
@@ -4309,7 +4712,21 @@
       "model": "XL7",
       "year_from": 2007,
       "year_to": 2009,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Suzuki",
+      "model": "XL7",
+      "year_from": 2007,
+      "year_to": 2009,
       "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "4 Runner",
+      "year_from": 1999,
+      "year_to": 2009,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Toyota",
@@ -4343,13 +4760,6 @@
       "make": "Toyota",
       "model": "Camry",
       "year_from": 2012,
-      "year_to": 2014,
-      "key_type": "Keyless entry remote"
-    },
-    {
-      "make": "Toyota",
-      "model": "Camry",
-      "year_from": 2014,
       "year_to": 2017,
       "key_type": "Key with built-in remote"
     },
@@ -4440,6 +4850,13 @@
     {
       "make": "Toyota",
       "model": "Highlander",
+      "year_from": 2014,
+      "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
+      "model": "Highlander",
       "year_from": 2024,
       "year_to": 2026,
       "key_type": "Smart key (push-button start)"
@@ -4517,7 +4934,7 @@
     {
       "make": "Toyota",
       "model": "Sequoia",
-      "year_from": 2008,
+      "year_from": 2001,
       "year_to": 2018,
       "key_type": "Keyless entry remote"
     },
@@ -4531,7 +4948,7 @@
     {
       "make": "Toyota",
       "model": "Sequoia",
-      "year_from": 2022,
+      "year_from": 2020,
       "year_to": 2022,
       "key_type": "Smart key (push-button start)"
     },
