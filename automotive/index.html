@@ -363,6 +363,13 @@
     color: #1a1b2e;
   }
 
+  /* OEM TOOLING: reuses the .ak-makes card; one tile per make group */
+  .ak-oem-list { list-style: none; margin: 0 0 1.15rem; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .ak-oem-list li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 14px; background: #fff; border: 1px solid rgba(26,79,160,0.13); border-radius: 10px; padding: 9px 14px; font-size: 13.5px; line-height: 1.5; color: #1a1b2e; }
+  .ak-oem-list strong { font-weight: 500; }
+  .ak-oem-list span { color: #5a6a7a; text-align: right; margin-left: auto; }
+  @media (max-width: 640px) { .ak-oem-list { grid-template-columns: 1fr; } }
+
   /* CTA */
   .ak-cta {
     background: linear-gradient(135deg, #0d1b2a, #1a3a6e);
@@ -686,6 +693,44 @@
       <span class="ak-trade-cap">EEPROM bench work</span>
       <span class="ak-trade-cap">Lockouts</span>
     </div>
+  </div>
+
+  <!-- OEM TOOLING -->
+  <div class="ak-makes" id="oem-tooling">
+    <h3>OEM tooling we use</h3>
+    <p class="sub">The manufacturers' own diagnostic and programming software, by make.</p>
+    <ul class="ak-oem-list">
+      <li><strong>Ford</strong><span>IDS, FDRS</span></li>
+      <li><strong>General Motors</strong><span>Techline Connect</span></li>
+      <li><strong>Chrysler, Dodge, Jeep, Ram</strong><span>wiTECH 2.0</span></li>
+      <li><strong>Nissan, Infiniti</strong><span>CONSULT-III Plus</span></li>
+      <li><strong>Mazda</strong><span>IDS, MDARS</span></li>
+      <li><strong>BMW</strong><span>ISTA</span></li>
+      <li><strong>Honda, Acura</strong><span>i-HDS</span></li>
+      <li><strong>Audi, Volkswagen</strong><span>ODIS</span></li>
+      <li><strong>Porsche</strong><span>PIWIS</span></li>
+      <li><strong>Mitsubishi</strong><span>MUT-III</span></li>
+      <li><strong>Toyota, Lexus, Scion</strong><span>GTS+</span></li>
+      <li><strong>Volvo</strong><span>VIDA</span></li>
+      <li><strong>Land Rover, Jaguar</strong><span>TOPIx, SDD, IDS</span></li>
+      <li><strong>Hyundai, Kia, Genesis</strong><span>GDS, KDS</span></li>
+    </ul>
+    <p class="ak-makes-note">
+      <i class="ti ti-info-circle"></i>
+      <span>ISTA cannot program keys. ODIS and PIWIS program only keys supplied by a dealer, never aftermarket keys.</span>
+    </p>
+    <p class="ak-makes-note">
+      <i class="ti ti-tool"></i>
+      <span>No OEM tool for your make does not mean we don't service it. We have many aftermarket tools that cover other vehicles and fill gaps even OEM tooling has.</span>
+    </p>
+    <p class="ak-makes-note">
+      <i class="ti ti-cpu"></i>
+      <span>We do much more than keys: module programming, resets and special service procedures.</span>
+    </p>
+    <p class="ak-makes-note">
+      <i class="ti ti-ban"></i>
+      <span>We do not do aftermarket tuning.</span>
+    </p>
   </div>
 
   <!-- MAKES -->
