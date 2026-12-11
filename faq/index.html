@@ -22,7 +22,7 @@
 <meta name="twitter:image" content="https://capsonkeytech.com/assets/photos/og-automotive.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.57.0/dist/tabler-icons.min.css">
 <link rel="stylesheet" href="/assets/site.css">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="theme-color" content="#193764">
@@ -39,7 +39,7 @@
   "telephone": "+1-208-419-7412",
   "email": "creed@capsonkeytech.com",
   "image": "https://capsonkeytech.com/assets/logo.png",
-  "description": "Mobile automotive, residential, and commercial locksmith services across Eastern Idaho. Licensed and insured. Open Mon–Fri, 8am–6pm — after-hours emergency messages welcome.",
+  "description": "Mobile automotive, residential, and commercial locksmith services across Eastern Idaho. Business licensed and insured. Open Mon–Fri, 8am–6pm — after-hours emergency messages welcome.",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Idaho Falls",
@@ -79,6 +79,8 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    { "@type": "Question", "name": "Do you have a key for my vehicle?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Check the list of vehicles we carry keys and remotes for at https://capsonkeytech.com/keys/. The list is not complete, so if your vehicle isn't on it, call or text (208) 419-7412 and ask." } },
     { "@type": "Question", "name": "Can you make a key if I've lost every key to my car?",
       "acceptedAnswer": { "@type": "Answer", "text": "Yes. When all keys are lost we need access to the vehicle and documents proving you own it. If you still have a working key and just want a spare, we only need that key and the vehicle." } },
     { "@type": "Question", "name": "What do you need from me to make a car key?",
@@ -126,25 +128,29 @@
     { "@type": "Question", "name": "Can you handle auction cars, repos and trade-ins that arrived with no keys?",
       "acceptedAnswer": { "@type": "Answer", "text": "Yes. All-keys-lost work is routine for us and we originate keys from scratch." } },
     { "@type": "Question", "name": "What is NASTF VSP and why does it matter?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Capson Key Tech is registered on the National Automotive Service Task Force Vehicle Security Professional Registry. That registration is what lets us obtain key codes and immobilizer programming data directly from the vehicle manufacturer, and holding it requires a background check, state licensing and carried liability insurance." } },
+      "acceptedAnswer": { "@type": "Answer", "text": "Capson Key Tech is registered on the National Automotive Service Task Force Vehicle Security Professional Registry. That registration is what lets us obtain key codes and immobilizer programming data directly from the vehicle manufacturer, and holding it requires a background check, business licensing and carried liability insurance." } },
     { "@type": "Question", "name": "Can you do module programming and EEPROM bench work?",
       "acceptedAnswer": { "@type": "Answer", "text": "Yes. When a module has to come out and be read directly we do that too, including EEPROM work — the step most shops have to send away." } },
+    { "@type": "Question", "name": "What OEM (factory) software do you use?",
+      "acceptedAnswer": { "@type": "Answer", "text": "We run the manufacturers' own diagnostic and programming software for Ford, General Motors, Chrysler, Dodge, Jeep, Ram, Nissan, Infiniti, Mazda, BMW, Honda, Acura, Audi, Volkswagen, Porsche, Mitsubishi, Toyota, Lexus, Scion, Volvo, Land Rover, Jaguar, Hyundai, Kia and Genesis. The list by make at https://capsonkeytech.com/automotive/#oem-tooling names each tool. No OEM tool for a make does not mean we don't service it: we also have many aftermarket tools." } },
+    { "@type": "Question", "name": "Do you do aftermarket tuning?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. We do not do any aftermarket tuning." } },
     { "@type": "Question", "name": "What's your turnaround for trade work?",
       "acceptedAnswer": { "@type": "Answer", "text": "Same or next business day." } },
     { "@type": "Question", "name": "How do we set up a wholesale account?",
       "acceptedAnswer": { "@type": "Answer", "text": "Give us a call to discuss it." } },
     { "@type": "Question", "name": "What areas do you serve, and do you charge for travel?",
-      "acceptedAnswer": { "@type": "Answer", "text": "We cover Idaho Falls, Ammon, Iona, Ucon, Shelley, Rigby, Firth, Ririe, Menan, Roberts, Lewisville, Blackfoot, Pocatello, Chubbuck, Rexburg, Sugar City and St. Anthony, plus the wider Eastern Idaho area on request. There is no travel fee in Idaho Falls, Ammon, Iona or Ucon. Elsewhere, ask and we'll let you know before we head out." } },
+      "acceptedAnswer": { "@type": "Answer", "text": "We cover Idaho Falls, Ammon, Iona, Ucon, Shelley, Rigby, Firth, Ririe, Menan, Roberts, Lewisville, Blackfoot, Pocatello, Chubbuck, Rexburg, Sugar City and St. Anthony, plus the wider Eastern Idaho area on request. There is no travel fee within 10 miles of downtown Idaho Falls. Farther out, ask and we'll let you know before we head out." } },
     { "@type": "Question", "name": "What are your hours? Do you handle after-hours emergencies?",
       "acceptedAnswer": { "@type": "Answer", "text": "We're open Monday to Friday, 8am to 6pm. Outside those hours you can still text or leave a message for emergencies." } },
     { "@type": "Question", "name": "Are you licensed and insured?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Yes. We're licensed and insured, and registered on the NASTF Vehicle Security Professional Registry, which requires a background check, state licensing and carried liability insurance." } },
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. We hold a business license and carry liability insurance, and we're registered on the NASTF Vehicle Security Professional Registry, which requires a background check, business licensing and carried liability insurance." } },
     { "@type": "Question", "name": "What payment methods do you take?",
       "acceptedAnswer": { "@type": "Answer", "text": "Card, cash and Venmo." } },
     { "@type": "Question", "name": "Do you guarantee your work?",
       "acceptedAnswer": { "@type": "Answer", "text": "Yes. All electronic keys we supply come with a two-year warranty, and all labor carries a 90-day guarantee." } },
     { "@type": "Question", "name": "How do I know you're a legitimate locksmith and not a scam?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Locksmithing has a real problem with bait-and-switch operators. We're a real local business in Idaho Falls, licensed and insured, and registered on the NASTF Vehicle Security Professional Registry — a credential that requires a background check, state licensing and carried liability insurance. You get a quote before any work starts." } },
+      "acceptedAnswer": { "@type": "Answer", "text": "Locksmithing has a real problem with bait-and-switch operators. We're a real local business in Idaho Falls, business licensed and insured, and registered on the NASTF Vehicle Security Professional Registry — a credential that requires a background check, business licensing and carried liability insurance. You get a quote before any work starts." } },
     { "@type": "Question", "name": "How do I get a quote?",
       "acceptedAnswer": { "@type": "Answer", "text": "Call or text (208) 419-7412, email creed@capsonkeytech.com, or send a message through the contact form. Quotes are free and there's no obligation." } }
   ]
@@ -293,6 +299,7 @@
         <li><a href="/automotive/">Automotive</a></li>
         <li><a href="/residential/">Residential</a></li>
         <li><a href="/commercial/">Commercial</a></li>
+        <li><a href="/faq/" aria-current="page">FAQ</a></li>
         <li><a href="/contact/">Contact</a></li>
       </ul>
       <a href="tel:2084197412" class="site-nav-cta"><i class="ti ti-phone"></i> (208) 419-7412</a>
@@ -330,6 +337,10 @@
   <div class="fq-group" id="automotive">
     <h2>Car keys &amp; automotive</h2>
 
+    <div class="fq-item">
+      <h3>Do you have a key for my vehicle?</h3>
+      <p>Check the <a href="/keys/">list of vehicles we carry keys and remotes for</a>. The list is not complete, so if your vehicle isn't on it, call or text <a href="tel:2084197412">(208) 419-7412</a> and ask.</p>
+    </div>
     <div class="fq-item">
       <h3>Can you make a key if I've lost every key to my car?</h3>
       <p>Yes. When all keys are lost we need access to the vehicle and documents proving you own it. If you still have a working key and just want a spare, we only need that key and the vehicle.</p>
@@ -449,8 +460,16 @@
       <p>Yes. When a module has to come out and be read directly we do that too, including EEPROM work — the step most shops have to send away.</p>
     </div>
     <div class="fq-item">
+      <h3>What OEM (factory) software do you use?</h3>
+      <p>We run the manufacturers' own diagnostic and programming software for Ford, General Motors, Chrysler, Dodge, Jeep, Ram, Nissan, Infiniti, Mazda, BMW, Honda, Acura, Audi, Volkswagen, Porsche, Mitsubishi, Toyota, Lexus, Scion, Volvo, Land Rover, Jaguar, Hyundai, Kia and Genesis. The <a href="/automotive/#oem-tooling">list by make</a> names each tool. No OEM tool for a make does not mean we don't service it: we also have many aftermarket tools.</p>
+    </div>
+    <div class="fq-item">
+      <h3>Do you do aftermarket tuning?</h3>
+      <p>No. We do not do any aftermarket tuning.</p>
+    </div>
+    <div class="fq-item">
       <h3>What is NASTF VSP and why does it matter?</h3>
-      <p>Capson Key Tech is registered on the National Automotive Service Task Force Vehicle Security Professional Registry. That registration is what lets us obtain key codes and immobilizer programming data directly from the vehicle manufacturer, and holding it requires a background check, state licensing and carried liability insurance.</p>
+      <p>Capson Key Tech is registered on the National Automotive Service Task Force Vehicle Security Professional Registry. That registration is what lets us obtain key codes and immobilizer programming data directly from the vehicle manufacturer, and holding it requires a background check, business licensing and carried liability insurance.</p>
     </div>
     <div class="fq-item">
       <h3>How do we set up a wholesale account?</h3>
@@ -464,7 +483,7 @@
 
     <div class="fq-item">
       <h3>What areas do you serve, and do you charge for travel?</h3>
-      <p>We cover Idaho Falls, Ammon, Iona, Ucon, Shelley, Rigby, Firth, Ririe, Menan, Roberts, Lewisville, Blackfoot, Pocatello, Chubbuck, Rexburg, Sugar City and St. Anthony, plus the wider Eastern Idaho area on request. There is no travel fee in Idaho Falls, Ammon, Iona or Ucon. Elsewhere, ask and we'll let you know before we head out.</p>
+      <p>We cover Idaho Falls, Ammon, Iona, Ucon, Shelley, Rigby, Firth, Ririe, Menan, Roberts, Lewisville, Blackfoot, Pocatello, Chubbuck, Rexburg, Sugar City and St. Anthony, plus the wider Eastern Idaho area on request. There is no travel fee within 10 miles of downtown Idaho Falls. Farther out, ask and we'll let you know before we head out.</p>
     </div>
     <div class="fq-item">
       <h3>What are your hours? Do you handle after-hours emergencies?</h3>
@@ -472,7 +491,7 @@
     </div>
     <div class="fq-item">
       <h3>Are you licensed and insured?</h3>
-      <p>Yes. We're licensed and insured, and registered on the NASTF Vehicle Security Professional Registry, which requires a background check, state licensing and carried liability insurance.</p>
+      <p>Yes. We hold a business license and carry liability insurance, and we're registered on the NASTF Vehicle Security Professional Registry, which requires a background check, business licensing and carried liability insurance.</p>
     </div>
     <div class="fq-item">
       <h3>What payment methods do you take?</h3>
@@ -484,7 +503,7 @@
     </div>
     <div class="fq-item">
       <h3>How do I know you're a legitimate locksmith and not a scam?</h3>
-      <p>Locksmithing has a real problem with bait-and-switch operators, so it's a fair question. We're a real local business in Idaho Falls, licensed and insured, and registered on the NASTF Vehicle Security Professional Registry — a credential that requires a background check, state licensing and carried liability insurance. You get a quote before any work starts.</p>
+      <p>Locksmithing has a real problem with bait-and-switch operators, so it's a fair question. We're a real local business in Idaho Falls, business licensed and insured, and registered on the NASTF Vehicle Security Professional Registry — a credential that requires a background check, business licensing and carried liability insurance. You get a quote before any work starts.</p>
     </div>
     <div class="fq-item">
       <h3>How do I get a quote?</h3>
@@ -510,12 +529,13 @@
   <div class="site-footer-inner">
     <div>
       <div class="site-footer-brand"><i class="ti ti-key"></i> Capson Key Tech</div>
-      <p class="tag">Mobile automotive, residential, and commercial locksmith services across Eastern Idaho. Licensed and insured. Open Mon–Fri, 8am–6pm — after-hours emergency messages welcome.</p>
+      <p class="tag">Mobile automotive, residential, and commercial locksmith services across Eastern Idaho. Business licensed and insured. Open Mon–Fri, 8am–6pm — after-hours emergency messages welcome.</p>
     </div>
     <div>
       <h4>Services</h4>
       <ul class="site-footer-links">
         <li><a href="/automotive/">Automotive</a></li>
+        <li><a href="/keys/">Keys we carry</a></li>
         <li><a href="/residential/">Residential</a></li>
         <li><a href="/commercial/">Commercial</a></li>
         <li><a href="/automotive/#trade">Shops &amp; Dealers</a></li>
@@ -533,6 +553,11 @@
   </div>
   <div class="site-footer-bottom">&copy; <span id="ck-year">2026</span> Capson Key Tech. All rights reserved.</div>
 </footer>
+
+<div class="site-quickbar">
+  <a href="tel:2084197412" class="site-quickbar-btn"><i class="ti ti-phone"></i> Call</a>
+  <a href="sms:+12084197412" class="site-quickbar-btn site-quickbar-btn-alt"><i class="ti ti-message"></i> Text</a>
+</div>
 
 <script>document.getElementById('ck-year').textContent = new Date().getFullYear();</script>
 <script src="/assets/site.js"></script>

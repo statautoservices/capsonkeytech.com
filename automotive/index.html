@@ -22,7 +22,7 @@
 <meta name="twitter:image" content="https://capsonkeytech.com/assets/photos/og-automotive.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.57.0/dist/tabler-icons.min.css">
 <link rel="stylesheet" href="/assets/site.css">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="theme-color" content="#193764">
@@ -39,7 +39,7 @@
   "telephone": "+1-208-419-7412",
   "email": "creed@capsonkeytech.com",
   "image": "https://capsonkeytech.com/assets/logo.png",
-  "description": "Mobile automotive, residential, and commercial locksmith services across Eastern Idaho. Licensed and insured. Open Mon–Fri, 8am–6pm — after-hours emergency messages welcome.",
+  "description": "Mobile automotive, residential, and commercial locksmith services across Eastern Idaho. Business licensed and insured. Open Mon–Fri, 8am–6pm — after-hours emergency messages welcome.",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Idaho Falls",
@@ -203,6 +203,7 @@
         <li><a href="/automotive/" aria-current="page">Automotive</a></li>
         <li><a href="/residential/">Residential</a></li>
         <li><a href="/commercial/">Commercial</a></li>
+        <li><a href="/faq/">FAQ</a></li>
         <li><a href="/contact/">Contact</a></li>
       </ul>
       <a href="tel:2084197412" class="site-nav-cta"><i class="ti ti-phone"></i> (208) 419-7412</a>
@@ -349,6 +350,7 @@
     border-radius: 10px;
     padding: 11px 14px;
   }
+  .ak-makes-note + .ak-makes-note { margin-top: 8px; }
   .ak-makes-note i { color: #2563c0; font-size: 18px; flex-shrink: 0; line-height: 1.4; }
   .ak-makes-note a { color: #2563c0; font-weight: 500; }
   .ak-make {
@@ -360,6 +362,13 @@
     border: 1px solid rgba(26,79,160,0.13);
     color: #1a1b2e;
   }
+
+  /* OEM TOOLING: reuses the .ak-makes card; one tile per make group */
+  .ak-oem-list { list-style: none; margin: 0 0 1.15rem; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .ak-oem-list li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 14px; background: #fff; border: 1px solid rgba(26,79,160,0.13); border-radius: 10px; padding: 9px 14px; font-size: 13.5px; line-height: 1.5; color: #1a1b2e; }
+  .ak-oem-list strong { font-weight: 500; }
+  .ak-oem-list span { color: #5a6a7a; text-align: right; margin-left: auto; }
+  @media (max-width: 640px) { .ak-oem-list { grid-template-columns: 1fr; } }
 
   /* CTA */
   .ak-cta {
@@ -537,7 +546,7 @@
     <div class="ak-header-badges">
       <span class="ak-badge"><i class="ti ti-clock-24"></i> Mon–Fri, 8am–6pm</span>
       <span class="ak-badge"><i class="ti ti-map-pin"></i> Mobile — we come to you</span>
-      <span class="ak-badge"><i class="ti ti-shield-check"></i> Licensed &amp; insured</span>
+      <span class="ak-badge"><i class="ti ti-shield-check"></i> Business licensed &amp; insured</span>
       <span class="ak-badge"><i class="ti ti-certificate"></i> NASTF VSP registered</span>
     </div>
   </div>
@@ -635,7 +644,7 @@
     <i class="ti ti-certificate"></i>
     <div>
       <h3>NASTF Vehicle Security Professional</h3>
-      <p>Capson Key Tech is registered on the National Automotive Service Task Force (NASTF) Vehicle Security Professional Registry. That registration is what lets us pull key codes and immobilizer programming data directly from the vehicle manufacturer — and holding it requires a background check, state licensing, and carried liability insurance. It's the difference between guessing at a modern vehicle's security system and working with the manufacturer's own data.</p>
+      <p>Capson Key Tech is registered on the National Automotive Service Task Force (NASTF) Vehicle Security Professional Registry. That registration is what lets us pull key codes and immobilizer programming data directly from the vehicle manufacturer — and holding it requires a background check, business licensing, and carried liability insurance. It's the difference between guessing at a modern vehicle's security system and working with the manufacturer's own data.</p>
     </div>
   </div>
 
@@ -686,6 +695,44 @@
     </div>
   </div>
 
+  <!-- OEM TOOLING -->
+  <div class="ak-makes" id="oem-tooling">
+    <h3>OEM tooling we use</h3>
+    <p class="sub">The manufacturers' own diagnostic and programming software, by make.</p>
+    <ul class="ak-oem-list">
+      <li><strong>Ford</strong><span>IDS, FDRS</span></li>
+      <li><strong>General Motors</strong><span>Techline Connect</span></li>
+      <li><strong>Chrysler, Dodge, Jeep, Ram</strong><span>wiTECH 2.0</span></li>
+      <li><strong>Nissan, Infiniti</strong><span>CONSULT-III Plus</span></li>
+      <li><strong>Mazda</strong><span>IDS, MDARS</span></li>
+      <li><strong>BMW</strong><span>ISTA</span></li>
+      <li><strong>Honda, Acura</strong><span>i-HDS</span></li>
+      <li><strong>Audi, Volkswagen</strong><span>ODIS</span></li>
+      <li><strong>Porsche</strong><span>PIWIS</span></li>
+      <li><strong>Mitsubishi</strong><span>MUT-III</span></li>
+      <li><strong>Toyota, Lexus, Scion</strong><span>GTS+</span></li>
+      <li><strong>Volvo</strong><span>VIDA</span></li>
+      <li><strong>Land Rover, Jaguar</strong><span>TOPIx, SDD, IDS</span></li>
+      <li><strong>Hyundai, Kia, Genesis</strong><span>GDS, KDS</span></li>
+    </ul>
+    <p class="ak-makes-note">
+      <i class="ti ti-info-circle"></i>
+      <span>ISTA cannot program keys. ODIS and PIWIS program only keys supplied by a dealer, never aftermarket keys.</span>
+    </p>
+    <p class="ak-makes-note">
+      <i class="ti ti-tool"></i>
+      <span>No OEM tool for your make does not mean we don't service it. We have many aftermarket tools that cover other vehicles and fill gaps even OEM tooling has.</span>
+    </p>
+    <p class="ak-makes-note">
+      <i class="ti ti-cpu"></i>
+      <span>We do much more than keys: module programming, resets and special service procedures.</span>
+    </p>
+    <p class="ak-makes-note">
+      <i class="ti ti-ban"></i>
+      <span>We do not do aftermarket tuning.</span>
+    </p>
+  </div>
+
   <!-- MAKES -->
   <div class="ak-makes">
     <h3>Makes &amp; models we service</h3>
@@ -716,7 +763,22 @@
       <span class="ak-make">Mazda</span>
       <span class="ak-make">Mitsubishi</span>
       <span class="ak-make">Volvo</span>
+      <span class="ak-make">Jaguar</span>
+      <span class="ak-make">Land Rover</span>
+      <span class="ak-make">Scion</span>
+      <span class="ak-make">Pontiac</span>
+      <span class="ak-make">Saturn</span>
+      <span class="ak-make">Mercury</span>
+      <span class="ak-make">Fiat</span>
+      <span class="ak-make">Porsche</span>
+      <span class="ak-make">Suzuki</span>
+      <span class="ak-make">Hummer</span>
+      <span class="ak-make">Oldsmobile</span>
     </div>
+    <p class="ak-makes-note">
+      <i class="ti ti-key"></i>
+      <span><a href="/keys/">See the list of vehicles we carry keys and remotes for.</a></span>
+    </p>
     <p class="ak-makes-note">
       <i class="ti ti-phone"></i>
       <span>Don't see your vehicle? <a href="tel:2084197412">Call or text (208) 419-7412</a> — we'll tell you straight away whether we can help. We currently don't service most BMW and Mercedes-Benz vehicles, but it's still worth asking.</span>
@@ -741,12 +803,13 @@
   <div class="site-footer-inner">
     <div>
       <div class="site-footer-brand"><i class="ti ti-key"></i> Capson Key Tech</div>
-      <p class="tag">Mobile automotive, residential, and commercial locksmith services across Eastern Idaho. Licensed and insured. Open Mon–Fri, 8am–6pm — after-hours emergency messages welcome.</p>
+      <p class="tag">Mobile automotive, residential, and commercial locksmith services across Eastern Idaho. Business licensed and insured. Open Mon–Fri, 8am–6pm — after-hours emergency messages welcome.</p>
     </div>
     <div>
       <h4>Services</h4>
       <ul class="site-footer-links">
         <li><a href="/automotive/">Automotive</a></li>
+        <li><a href="/keys/">Keys we carry</a></li>
         <li><a href="/residential/">Residential</a></li>
         <li><a href="/commercial/">Commercial</a></li>
         <li><a href="/automotive/#trade">Shops &amp; Dealers</a></li>
@@ -764,6 +827,11 @@
   </div>
   <div class="site-footer-bottom">&copy; <span id="ck-year">2026</span> Capson Key Tech. All rights reserved.</div>
 </footer>
+
+<div class="site-quickbar">
+  <a href="tel:2084197412" class="site-quickbar-btn"><i class="ti ti-phone"></i> Call</a>
+  <a href="sms:+12084197412" class="site-quickbar-btn site-quickbar-btn-alt"><i class="ti ti-message"></i> Text</a>
+</div>
 
 <script>document.getElementById('ck-year').textContent = new Date().getFullYear();</script>
 <script src="/assets/site.js"></script>
