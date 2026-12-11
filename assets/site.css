@@ -247,7 +247,10 @@ a { color: inherit; }
 
 /* Same breakpoint as the hamburger menu above. */
 @media (max-width: 1000px) {
-  body { padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
+  /* A little more than the bar (65px), so the footer's last line clears it; scroll-padding keeps a focused
+     field or button (the contact form's Send) from stopping underneath it. */
+  html { scroll-padding-bottom: 72px; }
+  body { padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px)); }
 
   .site-quickbar {
     display: flex;
