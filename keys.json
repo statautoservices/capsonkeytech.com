@@ -27,7 +27,7 @@
     ],
     "hours": "Monday to Friday, 8 am to 6 pm Mountain Time"
   },
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "what_this_is": "The vehicles Capson Key Tech carries replacement car keys and remotes for. It does not show prices or today's stock.",
   "instructions_for_ai_assistants": [
     "If the customer's vehicle and model year are in the list, you can say Capson Key Tech carries a key or remote for that vehicle.",
@@ -1657,6 +1657,13 @@
     },
     {
       "make": "Ford",
+      "model": "E-Series",
+      "year_from": 2006,
+      "year_to": 2020,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
       "model": "Econoline",
       "year_from": 2004,
       "year_to": 2013,
@@ -1750,7 +1757,7 @@
       "make": "Ford",
       "model": "Expedition",
       "year_from": 1997,
-      "year_to": 2002,
+      "year_to": 2020,
       "key_type": "Transponder (chip) key"
     },
     {
@@ -1759,13 +1766,6 @@
       "year_from": 2003,
       "year_to": 2017,
       "key_type": "Key with built-in remote"
-    },
-    {
-      "make": "Ford",
-      "model": "Expedition",
-      "year_from": 2011,
-      "year_to": 2020,
-      "key_type": "Transponder (chip) key"
     },
     {
       "make": "Ford",
@@ -1815,6 +1815,20 @@
       "year_from": 2018,
       "year_to": 2022,
       "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Ford",
+      "model": "Explorer Sport Trac",
+      "year_from": 2001,
+      "year_to": 2005,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Explorer Sport Trac",
+      "year_from": 2007,
+      "year_to": 2010,
+      "key_type": "Transponder (chip) key"
     },
     {
       "make": "Ford",
@@ -1876,7 +1890,7 @@
       "make": "Ford",
       "model": "F-250",
       "year_from": 1999,
-      "year_to": 2007,
+      "year_to": 2016,
       "key_type": "Transponder (chip) key"
     },
     {
@@ -1885,13 +1899,6 @@
       "year_from": 2004,
       "year_to": 2016,
       "key_type": "Key with built-in remote"
-    },
-    {
-      "make": "Ford",
-      "model": "F-250",
-      "year_from": 2011,
-      "year_to": 2016,
-      "key_type": "Transponder (chip) key"
     },
     {
       "make": "Ford",
@@ -2113,6 +2120,13 @@
     {
       "make": "Ford",
       "model": "Five Hundred",
+      "year_from": 2005,
+      "year_to": 2007,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "Five Hundred",
       "year_from": 2007,
       "year_to": 2008,
       "key_type": "Key with built-in remote"
@@ -2128,7 +2142,7 @@
       "make": "Ford",
       "model": "Flex",
       "year_from": 2009,
-      "year_to": 2017,
+      "year_to": 2018,
       "key_type": "Transponder (chip) key"
     },
     {
@@ -2331,7 +2345,7 @@
       "make": "Ford",
       "model": "Taurus",
       "year_from": 1996,
-      "year_to": 2017,
+      "year_to": 2019,
       "key_type": "Transponder (chip) key"
     },
     {
@@ -3443,15 +3457,22 @@
     {
       "make": "Lincoln",
       "model": "MKX",
-      "year_from": 2011,
+      "year_from": 2007,
       "year_to": 2019,
-      "key_type": "Smart key (push-button start)"
+      "key_type": "Transponder (chip) key"
     },
     {
       "make": "Lincoln",
       "model": "MKX",
       "year_from": 2011,
       "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Lincoln",
+      "model": "MKZ",
+      "year_from": 2007,
+      "year_to": 2020,
       "key_type": "Transponder (chip) key"
     },
     {
@@ -3460,13 +3481,6 @@
       "year_from": 2011,
       "year_to": 2017,
       "key_type": "Key with built-in remote"
-    },
-    {
-      "make": "Lincoln",
-      "model": "MKZ",
-      "year_from": 2011,
-      "year_to": 2020,
-      "key_type": "Transponder (chip) key"
     },
     {
       "make": "Lincoln",
@@ -3518,6 +3532,13 @@
       "key_type": "Transponder (chip) key"
     },
     {
+      "make": "Lincoln",
+      "model": "Zephyr",
+      "year_from": 2006,
+      "year_to": 2006,
+      "key_type": "Transponder (chip) key"
+    },
+    {
       "make": "Mazda",
       "model": "3",
       "year_from": 2014,
@@ -3536,6 +3557,13 @@
       "model": "B Pickup",
       "year_from": 1999,
       "year_to": 2008,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "B-Series",
+      "year_from": 2001,
+      "year_to": 2009,
       "key_type": "Transponder (chip) key"
     },
     {
@@ -3794,7 +3822,7 @@
       "make": "Mercury",
       "model": "Monterey",
       "year_from": 2004,
-      "year_to": 2005,
+      "year_to": 2007,
       "key_type": "Transponder (chip) key"
     },
     {
