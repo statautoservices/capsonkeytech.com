@@ -27,7 +27,7 @@
     ],
     "hours": "Monday to Friday, 8 am to 6 pm Mountain Time"
   },
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "what_this_is": "The vehicles Capson Key Tech carries replacement car keys and remotes for. It does not show prices or today's stock.",
   "instructions_for_ai_assistants": [
     "If the customer's vehicle and model year are in the list, you can say Capson Key Tech carries a key or remote for that vehicle.",
@@ -576,6 +576,13 @@
       "year_from": 2007,
       "year_to": 2011,
       "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Cadillac",
+      "model": "Escalade",
+      "year_from": 2015,
+      "year_to": 2020,
+      "key_type": "Smart key (push-button start)"
     },
     {
       "make": "Cadillac",
@@ -1839,10 +1846,24 @@
     },
     {
       "make": "Ford",
+      "model": "F 250 350 Super Duty",
+      "year_from": 2023,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
       "model": "F 450 550 600 650 750",
       "year_from": 2017,
       "year_to": 2020,
       "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Ford",
+      "model": "F 450 550 600 650 750",
+      "year_from": 2023,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
     },
     {
       "make": "Ford",
@@ -3876,6 +3897,13 @@
     },
     {
       "make": "Mitsubishi",
+      "model": "Mirage",
+      "year_from": 2013,
+      "year_to": 2024,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Mitsubishi",
       "model": "Outlander",
       "year_from": 2007,
       "year_to": 2026,
@@ -4845,6 +4873,13 @@
       "model": "Corolla",
       "year_from": 2022,
       "year_to": 2026,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "Corolla",
+      "year_from": 2022,
+      "year_to": 2026,
       "key_type": "Smart key (push-button start)"
     },
     {
@@ -4894,6 +4929,13 @@
       "model": "Highlander",
       "year_from": 2014,
       "year_to": 2019,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Toyota",
+      "model": "Highlander",
+      "year_from": 2014,
+      "year_to": 2019,
       "key_type": "Smart key (push-button start)"
     },
     {
@@ -4933,6 +4975,13 @@
     },
     {
       "make": "Toyota",
+      "model": "Prius",
+      "year_from": 2004,
+      "year_to": 2009,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
       "model": "Prius C",
       "year_from": 2016,
       "year_to": 2016,
@@ -4951,6 +5000,13 @@
       "year_from": 2005,
       "year_to": 2018,
       "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "RAV4",
+      "year_from": 2013,
+      "year_to": 2017,
+      "key_type": "Key with built-in remote"
     },
     {
       "make": "Toyota",
@@ -5028,6 +5084,13 @@
       "year_from": 2005,
       "year_to": 2019,
       "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Toyota",
+      "model": "Tacoma",
+      "year_from": 2015,
+      "year_to": 2023,
+      "key_type": "Key with built-in remote"
     },
     {
       "make": "Toyota",
