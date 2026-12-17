@@ -27,7 +27,7 @@
     ],
     "hours": "Monday to Friday, 8 am to 6 pm Mountain Time"
   },
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "what_this_is": "The vehicles Capson Key Tech carries replacement car keys and remotes for. It does not show prices or today's stock.",
   "instructions_for_ai_assistants": [
     "If the customer's vehicle and model year are in the list, you can say Capson Key Tech carries a key or remote for that vehicle.",
@@ -243,7 +243,7 @@
     },
     {
       "make": "Acura",
-      "model": "Rsx",
+      "model": "RSX",
       "year_from": 2002,
       "year_to": 2006,
       "key_type": "Transponder (chip) key"
@@ -341,14 +341,7 @@
     },
     {
       "make": "Audi",
-      "model": "Tt",
-      "year_from": 2001,
-      "year_to": 2005,
-      "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Audi",
-      "model": "TT Coupe Roadster",
+      "model": "TT",
       "year_from": 2000,
       "year_to": 2006,
       "key_type": "Transponder (chip) key"
@@ -432,28 +425,28 @@
     },
     {
       "make": "Buick",
-      "model": "Lacrosse",
+      "model": "LaCrosse",
       "year_from": 2005,
       "year_to": 2009,
       "key_type": "Keyless entry remote"
     },
     {
       "make": "Buick",
-      "model": "Lacrosse",
+      "model": "LaCrosse",
       "year_from": 2010,
       "year_to": 2016,
       "key_type": "Flip key with remote"
     },
     {
       "make": "Buick",
-      "model": "Lacrosse",
+      "model": "LaCrosse",
       "year_from": 2010,
       "year_to": 2016,
       "key_type": "Transponder (chip) key"
     },
     {
       "make": "Buick",
-      "model": "Lesabre",
+      "model": "LeSabre",
       "year_from": 2000,
       "year_to": 2005,
       "key_type": "Transponder (chip) key"
@@ -1153,7 +1146,7 @@
     },
     {
       "make": "Chrysler",
-      "model": "300 M",
+      "model": "300M",
       "year_from": 1998,
       "year_to": 2004,
       "key_type": "Transponder (chip) key"
@@ -1266,20 +1259,13 @@
     {
       "make": "Chrysler",
       "model": "Town & Country",
-      "year_from": 2008,
-      "year_to": 2016,
-      "key_type": "Fobik key"
-    },
-    {
-      "make": "Chrysler",
-      "model": "Town and Country",
       "year_from": 2001,
       "year_to": 2015,
       "key_type": "Transponder (chip) key"
     },
     {
       "make": "Chrysler",
-      "model": "Town and Country",
+      "model": "Town & Country",
       "year_from": 2008,
       "year_to": 2016,
       "key_type": "Fobik key"
@@ -1531,45 +1517,31 @@
     },
     {
       "make": "Dodge",
-      "model": "RAM",
-      "year_from": 2009,
-      "year_to": 2012,
-      "key_type": "Fobik key"
-    },
-    {
-      "make": "Dodge",
-      "model": "RAM",
-      "year_from": 2013,
-      "year_to": 2018,
-      "key_type": "Smart key (push-button start)"
-    },
-    {
-      "make": "Dodge",
-      "model": "RAM 1500",
-      "year_from": 2019,
-      "year_to": 2026,
-      "key_type": "Smart key (push-button start)"
-    },
-    {
-      "make": "Dodge",
-      "model": "Ram Truck",
+      "model": "Ram",
       "year_from": 2002,
       "year_to": 2009,
       "key_type": "Transponder (chip) key"
     },
     {
       "make": "Dodge",
-      "model": "Ram Truck",
+      "model": "Ram",
       "year_from": 2006,
       "year_to": 2009,
       "key_type": "Key with built-in remote"
     },
     {
       "make": "Dodge",
-      "model": "Ram Truck",
+      "model": "Ram",
       "year_from": 2009,
       "year_to": 2012,
       "key_type": "Fobik key"
+    },
+    {
+      "make": "Dodge",
+      "model": "Ram",
+      "year_from": 2013,
+      "year_to": 2018,
+      "key_type": "Smart key (push-button start)"
     },
     {
       "make": "Dodge",
@@ -1665,21 +1637,14 @@
     {
       "make": "Ford",
       "model": "E-Series",
-      "year_from": 2006,
-      "year_to": 2020,
-      "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Ford",
-      "model": "Econoline",
       "year_from": 2004,
       "year_to": 2013,
       "key_type": "Key with built-in remote"
     },
     {
       "make": "Ford",
-      "model": "Econoline",
-      "year_from": 2008,
+      "model": "E-Series",
+      "year_from": 2006,
       "year_to": 2020,
       "key_type": "Transponder (chip) key"
     },
@@ -1839,34 +1804,6 @@
     },
     {
       "make": "Ford",
-      "model": "F 250 350 Super Duty",
-      "year_from": 2017,
-      "year_to": 2020,
-      "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Ford",
-      "model": "F 250 350 Super Duty",
-      "year_from": 2023,
-      "year_to": 2026,
-      "key_type": "Smart key (push-button start)"
-    },
-    {
-      "make": "Ford",
-      "model": "F 450 550 600 650 750",
-      "year_from": 2017,
-      "year_to": 2020,
-      "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Ford",
-      "model": "F 450 550 600 650 750",
-      "year_from": 2023,
-      "year_to": 2026,
-      "key_type": "Smart key (push-button start)"
-    },
-    {
-      "make": "Ford",
       "model": "F-150",
       "year_from": 1999,
       "year_to": 2020,
@@ -1895,6 +1832,13 @@
     },
     {
       "make": "Ford",
+      "model": "F-150 Lightning",
+      "year_from": 2022,
+      "year_to": 2024,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
       "model": "F-150 Raptor",
       "year_from": 2018,
       "year_to": 2023,
@@ -1911,7 +1855,7 @@
       "make": "Ford",
       "model": "F-250",
       "year_from": 1999,
-      "year_to": 2016,
+      "year_to": 2020,
       "key_type": "Transponder (chip) key"
     },
     {
@@ -1953,7 +1897,7 @@
       "make": "Ford",
       "model": "F-350",
       "year_from": 2011,
-      "year_to": 2016,
+      "year_to": 2020,
       "key_type": "Transponder (chip) key"
     },
     {
@@ -1981,7 +1925,7 @@
       "make": "Ford",
       "model": "F-450",
       "year_from": 2012,
-      "year_to": 2017,
+      "year_to": 2020,
       "key_type": "Transponder (chip) key"
     },
     {
@@ -2009,7 +1953,7 @@
       "make": "Ford",
       "model": "F-550",
       "year_from": 2012,
-      "year_to": 2017,
+      "year_to": 2020,
       "key_type": "Transponder (chip) key"
     },
     {
@@ -2037,7 +1981,7 @@
       "make": "Ford",
       "model": "F-600",
       "year_from": 2012,
-      "year_to": 2017,
+      "year_to": 2020,
       "key_type": "Transponder (chip) key"
     },
     {
@@ -2065,7 +2009,7 @@
       "make": "Ford",
       "model": "F-650",
       "year_from": 2012,
-      "year_to": 2017,
+      "year_to": 2020,
       "key_type": "Transponder (chip) key"
     },
     {
@@ -2093,7 +2037,7 @@
       "make": "Ford",
       "model": "F-750",
       "year_from": 2012,
-      "year_to": 2017,
+      "year_to": 2020,
       "key_type": "Transponder (chip) key"
     },
     {
@@ -2115,13 +2059,6 @@
       "model": "F-Series",
       "year_from": 2015,
       "year_to": 2022,
-      "key_type": "Flip key with remote"
-    },
-    {
-      "make": "Ford",
-      "model": "F250-F600",
-      "year_from": 2023,
-      "year_to": 2025,
       "key_type": "Flip key with remote"
     },
     {
@@ -2170,7 +2107,7 @@
       "make": "Ford",
       "model": "Flex",
       "year_from": 2013,
-      "year_to": 2019,
+      "year_to": 2020,
       "key_type": "Smart key (push-button start)"
     },
     {
@@ -2192,6 +2129,13 @@
       "model": "Focus",
       "year_from": 2012,
       "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Ford",
+      "model": "Focus BEV",
+      "year_from": 2015,
+      "year_to": 2016,
       "key_type": "Smart key (push-button start)"
     },
     {
@@ -2249,13 +2193,6 @@
       "year_from": 2005,
       "year_to": 2006,
       "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Ford",
-      "model": "Lightning / F-150 EV",
-      "year_from": 2022,
-      "year_to": 2024,
-      "key_type": "Smart key (push-button start)"
     },
     {
       "make": "Ford",
@@ -2351,13 +2288,6 @@
     {
       "make": "Ford",
       "model": "Ranger STX",
-      "year_from": 2019,
-      "year_to": 2019,
-      "key_type": "Flip key with remote"
-    },
-    {
-      "make": "Ford",
-      "model": "Raptor",
       "year_from": 2019,
       "year_to": 2019,
       "key_type": "Flip key with remote"
@@ -2651,13 +2581,6 @@
     },
     {
       "make": "Honda",
-      "model": "Accord (Sedan)",
-      "year_from": 2008,
-      "year_to": 2012,
-      "key_type": "Key with built-in remote"
-    },
-    {
-      "make": "Honda",
       "model": "Accord Crosstour",
       "year_from": 2010,
       "year_to": 2013,
@@ -2668,6 +2591,13 @@
       "model": "Accord Crosstour",
       "year_from": 2013,
       "year_to": 2015,
+      "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Honda",
+      "model": "Accord Sedan",
+      "year_from": 2008,
+      "year_to": 2012,
       "key_type": "Key with built-in remote"
     },
     {
@@ -2708,16 +2638,30 @@
     {
       "make": "Honda",
       "model": "Civic",
+      "year_from": 2018,
+      "year_to": 2019,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Honda",
+      "model": "Civic",
       "year_from": 2022,
       "year_to": 2024,
       "key_type": "Smart key (push-button start)"
     },
     {
       "make": "Honda",
-      "model": "CR Z",
-      "year_from": 2011,
-      "year_to": 2015,
-      "key_type": "Transponder (chip) key"
+      "model": "Civic Type R",
+      "year_from": 2017,
+      "year_to": 2021,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Honda",
+      "model": "Civic Type R",
+      "year_from": 2023,
+      "year_to": 2026,
+      "key_type": "Smart key (push-button start)"
     },
     {
       "make": "Honda",
@@ -2746,6 +2690,13 @@
       "year_from": 2023,
       "year_to": 2026,
       "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Honda",
+      "model": "CR-Z",
+      "year_from": 2011,
+      "year_to": 2015,
+      "key_type": "Transponder (chip) key"
     },
     {
       "make": "Honda",
@@ -2784,7 +2735,7 @@
     },
     {
       "make": "Honda",
-      "model": "HR V",
+      "model": "HR-V",
       "year_from": 2023,
       "year_to": 2026,
       "key_type": "Smart key (push-button start)"
@@ -2813,6 +2764,13 @@
     {
       "make": "Honda",
       "model": "Odyssey",
+      "year_from": 2018,
+      "year_to": 2020,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Honda",
+      "model": "Odyssey",
       "year_from": 2025,
       "year_to": 2026,
       "key_type": "Smart key (push-button start)"
@@ -2830,6 +2788,13 @@
       "year_from": 2009,
       "year_to": 2015,
       "key_type": "Key with built-in remote"
+    },
+    {
+      "make": "Honda",
+      "model": "Pilot",
+      "year_from": 2016,
+      "year_to": 2018,
+      "key_type": "Smart key (push-button start)"
     },
     {
       "make": "Honda",
@@ -2865,13 +2830,6 @@
       "year_from": 2000,
       "year_to": 2005,
       "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Honda",
-      "model": "Type R",
-      "year_from": 2023,
-      "year_to": 2026,
-      "key_type": "Smart key (push-button start)"
     },
     {
       "make": "Hummer",
@@ -3190,7 +3148,7 @@
     },
     {
       "make": "Jeep",
-      "model": "Wagoneer S EV",
+      "model": "Wagoneer S",
       "year_from": 2024,
       "year_to": 2025,
       "key_type": "Smart key (push-button start)"
@@ -3218,7 +3176,7 @@
     },
     {
       "make": "Kia",
-      "model": "Carnival MPV",
+      "model": "Carnival",
       "year_from": 2024,
       "year_to": 2027,
       "key_type": "Smart key (push-button start)"
@@ -3568,10 +3526,66 @@
     },
     {
       "make": "Mazda",
+      "model": "2",
+      "year_from": 2011,
+      "year_to": 2015,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
       "model": "3",
-      "year_from": 2014,
-      "year_to": 2018,
+      "year_from": 2004,
+      "year_to": 2006,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Mazda",
+      "model": "3",
+      "year_from": 2004,
+      "year_to": 2015,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "3",
+      "year_from": 2010,
+      "year_to": 2013,
+      "key_type": "Flip key with remote"
+    },
+    {
+      "make": "Mazda",
+      "model": "3",
+      "year_from": 2010,
+      "year_to": 2025,
       "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Mazda",
+      "model": "5",
+      "year_from": 2006,
+      "year_to": 2015,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "6",
+      "year_from": 2003,
+      "year_to": 2005,
+      "key_type": "Keyless entry remote"
+    },
+    {
+      "make": "Mazda",
+      "model": "6",
+      "year_from": 2003,
+      "year_to": 2011,
+      "key_type": "Transponder (chip) key"
+    },
+    {
+      "make": "Mazda",
+      "model": "6",
+      "year_from": 2009,
+      "year_to": 2013,
+      "key_type": "Flip key with remote"
     },
     {
       "make": "Mazda",
@@ -3582,21 +3596,14 @@
     },
     {
       "make": "Mazda",
-      "model": "B Pickup",
-      "year_from": 1999,
-      "year_to": 2008,
-      "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Mazda",
       "model": "B-Series",
-      "year_from": 2001,
+      "year_from": 1999,
       "year_to": 2009,
       "key_type": "Transponder (chip) key"
     },
     {
       "make": "Mazda",
-      "model": "CX 3",
+      "model": "CX-3",
       "year_from": 2021,
       "year_to": 2024,
       "key_type": "Smart key (push-button start)"
@@ -3673,77 +3680,7 @@
     },
     {
       "make": "Mazda",
-      "model": "Mazda 2",
-      "year_from": 2011,
-      "year_to": 2015,
-      "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Mazda",
-      "model": "Mazda 3",
-      "year_from": 2004,
-      "year_to": 2006,
-      "key_type": "Keyless entry remote"
-    },
-    {
-      "make": "Mazda",
-      "model": "Mazda 3",
-      "year_from": 2004,
-      "year_to": 2015,
-      "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Mazda",
-      "model": "Mazda 3",
-      "year_from": 2010,
-      "year_to": 2013,
-      "key_type": "Flip key with remote"
-    },
-    {
-      "make": "Mazda",
-      "model": "Mazda 3",
-      "year_from": 2010,
-      "year_to": 2013,
-      "key_type": "Smart key (push-button start)"
-    },
-    {
-      "make": "Mazda",
-      "model": "Mazda 3",
-      "year_from": 2019,
-      "year_to": 2025,
-      "key_type": "Smart key (push-button start)"
-    },
-    {
-      "make": "Mazda",
-      "model": "Mazda 5",
-      "year_from": 2006,
-      "year_to": 2015,
-      "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Mazda",
-      "model": "Mazda 6",
-      "year_from": 2003,
-      "year_to": 2005,
-      "key_type": "Keyless entry remote"
-    },
-    {
-      "make": "Mazda",
-      "model": "Mazda 6",
-      "year_from": 2003,
-      "year_to": 2011,
-      "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Mazda",
-      "model": "Mazda 6",
-      "year_from": 2009,
-      "year_to": 2013,
-      "key_type": "Flip key with remote"
-    },
-    {
-      "make": "Mazda",
-      "model": "MX 30",
+      "model": "MX-30",
       "year_from": 2021,
       "year_to": 2023,
       "key_type": "Smart key (push-button start)"
@@ -3771,7 +3708,7 @@
     },
     {
       "make": "Mazda",
-      "model": "RX 8",
+      "model": "RX-8",
       "year_from": 2004,
       "year_to": 2011,
       "key_type": "Transponder (chip) key"
@@ -4198,7 +4135,7 @@
     },
     {
       "make": "Nissan",
-      "model": "X Terra",
+      "model": "Xterra",
       "year_from": 2005,
       "year_to": 2012,
       "key_type": "Transponder (chip) key"
@@ -4331,7 +4268,7 @@
     },
     {
       "make": "Porsche",
-      "model": "Boxter",
+      "model": "Boxster",
       "year_from": 1997,
       "year_to": 2011,
       "key_type": "Transponder (chip) key"
@@ -4375,7 +4312,7 @@
       "make": "RAM",
       "model": "1500",
       "year_from": 2013,
-      "year_to": 2025,
+      "year_to": 2026,
       "key_type": "Smart key (push-button start)"
     },
     {
@@ -4436,21 +4373,21 @@
     },
     {
       "make": "RAM",
-      "model": "Promaster",
+      "model": "ProMaster",
       "year_from": 2014,
       "year_to": 2018,
       "key_type": "Transponder (chip) key"
     },
     {
       "make": "RAM",
-      "model": "Promaster",
+      "model": "ProMaster",
       "year_from": 2015,
       "year_to": 2021,
       "key_type": "Key with built-in remote"
     },
     {
       "make": "RAM",
-      "model": "Promaster",
+      "model": "ProMaster",
       "year_from": 2022,
       "year_to": 2026,
       "key_type": "Smart key (push-button start)"
@@ -4520,7 +4457,7 @@
     },
     {
       "make": "Scion",
-      "model": "IA",
+      "model": "iA",
       "year_from": 2016,
       "year_to": 2016,
       "key_type": "Smart key (push-button start)"
@@ -4573,6 +4510,13 @@
       "year_from": 2024,
       "year_to": 2026,
       "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "year_from": 2013,
+      "year_to": 2017,
+      "key_type": "Key with built-in remote"
     },
     {
       "make": "Subaru",
@@ -4709,27 +4653,6 @@
     },
     {
       "make": "Subaru",
-      "model": "Sti",
-      "year_from": 2005,
-      "year_to": 2014,
-      "key_type": "Keyless entry remote"
-    },
-    {
-      "make": "Subaru",
-      "model": "Sti",
-      "year_from": 2011,
-      "year_to": 2014,
-      "key_type": "Transponder (chip) key"
-    },
-    {
-      "make": "Subaru",
-      "model": "Sti",
-      "year_from": 2015,
-      "year_to": 2018,
-      "key_type": "Key with built-in remote"
-    },
-    {
-      "make": "Subaru",
       "model": "Tribeca",
       "year_from": 2005,
       "year_to": 2007,
@@ -4758,24 +4681,24 @@
     },
     {
       "make": "Subaru",
-      "model": "XV Crosstrek",
-      "year_from": 2013,
-      "year_to": 2017,
-      "key_type": "Key with built-in remote"
+      "model": "WRX STI",
+      "year_from": 2005,
+      "year_to": 2014,
+      "key_type": "Keyless entry remote"
     },
     {
       "make": "Subaru",
-      "model": "XV Crosstrek",
-      "year_from": 2019,
-      "year_to": 2023,
-      "key_type": "Key with built-in remote"
+      "model": "WRX STI",
+      "year_from": 2011,
+      "year_to": 2014,
+      "key_type": "Transponder (chip) key"
     },
     {
       "make": "Subaru",
-      "model": "XV Crosstrek",
-      "year_from": 2024,
-      "year_to": 2026,
-      "key_type": "Smart key (push-button start)"
+      "model": "WRX STI",
+      "year_from": 2015,
+      "year_to": 2018,
+      "key_type": "Key with built-in remote"
     },
     {
       "make": "Suzuki",
@@ -4793,22 +4716,22 @@
     },
     {
       "make": "Toyota",
-      "model": "4 Runner",
+      "model": "4Runner",
       "year_from": 1999,
       "year_to": 2009,
       "key_type": "Keyless entry remote"
     },
     {
       "make": "Toyota",
-      "model": "4 Runner",
+      "model": "4Runner",
       "year_from": 2003,
       "year_to": 2020,
       "key_type": "Transponder (chip) key"
     },
     {
       "make": "Toyota",
-      "model": "4 Runner",
-      "year_from": 2021,
+      "model": "4Runner",
+      "year_from": 2020,
       "year_to": 2026,
       "key_type": "Smart key (push-button start)"
     },
@@ -4962,6 +4885,13 @@
     {
       "make": "Toyota",
       "model": "Land Cruiser",
+      "year_from": 2016,
+      "year_to": 2018,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
+      "model": "Land Cruiser",
       "year_from": 2024,
       "year_to": 2026,
       "key_type": "Smart key (push-button start)"
@@ -4978,6 +4908,13 @@
       "model": "Prius",
       "year_from": 2004,
       "year_to": 2009,
+      "key_type": "Smart key (push-button start)"
+    },
+    {
+      "make": "Toyota",
+      "model": "Prius C",
+      "year_from": 2012,
+      "year_to": 2015,
       "key_type": "Smart key (push-button start)"
     },
     {
@@ -5095,7 +5032,7 @@
     {
       "make": "Toyota",
       "model": "Tacoma",
-      "year_from": 2021,
+      "year_from": 2015,
       "year_to": 2023,
       "key_type": "Smart key (push-button start)"
     },
@@ -5116,7 +5053,7 @@
     {
       "make": "Toyota",
       "model": "Tundra",
-      "year_from": 2021,
+      "year_from": 2019,
       "year_to": 2021,
       "key_type": "Smart key (push-button start)"
     },
@@ -5157,7 +5094,7 @@
     },
     {
       "make": "Toyota",
-      "model": "Yaris IA",
+      "model": "Yaris iA",
       "year_from": 2017,
       "year_to": 2018,
       "key_type": "Smart key (push-button start)"
@@ -5213,14 +5150,14 @@
     },
     {
       "make": "Volkswagen",
-      "model": "Eurovan",
+      "model": "EuroVan",
       "year_from": 1998,
       "year_to": 1999,
       "key_type": "Transponder (chip) key"
     },
     {
       "make": "Volkswagen",
-      "model": "Gli",
+      "model": "GLI",
       "year_from": 2008,
       "year_to": 2010,
       "key_type": "Transponder (chip) key"
