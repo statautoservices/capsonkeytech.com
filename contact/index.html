@@ -446,6 +446,29 @@
     var statusBox = document.getElementById('ct-status');
     var submitBtn = document.getElementById('ct-submit-btn');
 
+    // A link can open this form with the service, vehicle and message already filled in:
+    // /contact/#service=Automotive&vehicle=2018%20Honda%20Accord&message=...
+    // Only these three fields are read, only while they are empty, and nothing is ever sent by a link.
+    var link = new URLSearchParams((location.search.slice(1) + '&' + location.hash.slice(1)).replace(/&amp;/g, '&'));
+    var filled = false;
+    [['service', 'ct-service', 20], ['vehicle', 'ct-vehicle', 100], ['message', 'ct-message', 1000]].forEach(function (f) {
+      var field = document.getElementById(f[1]);
+      var text = (link.get(f[0]) || '').trim().slice(0, f[2]);
+      if (!text || field.value) return;
+      if (field.options) {
+        var match = Array.prototype.filter.call(field.options, function (o) { return o.value && o.value.toLowerCase() === text.toLowerCase(); })[0];
+        if (!match) return;
+        text = match.value;
+      }
+      field.value = text;
+      filled = true;
+    });
+    if (filled) {
+      var header = document.querySelector('header');
+      form.style.scrollMarginTop = ((header ? header.offsetHeight : 0) + 16) + 'px'; // the menu bar stays on top of the page
+      form.scrollIntoView();
+    }
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
 
