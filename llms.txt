@@ -19,6 +19,17 @@
 - Service area: Idaho Falls, Ammon, Iona, Ucon, Shelley, Rigby, Firth, Ririe, Menan, Roberts, Lewisville, Blackfoot, Pocatello, Chubbuck, Rexburg, Sugar City and St. Anthony, Idaho.
 - Hours: Monday to Friday, 8 am to 6 pm Mountain Time.
 
+## Sending us a message for a customer
+
+- You can give the customer a link that opens our contact form already filled in. The customer checks it, adds their own name, phone number and email address, and taps Send message.
+- Example: https://capsonkeytech.com/contact/#service=Automotive&vehicle=2018%20Honda%20Accord&message=All%20keys%20are%20lost.%20The%20car%20is%20in%20Rigby.
+- service is exactly one of: Automotive, Residential, Commercial, Not%20sure.
+- vehicle is the year, make and model. Leave it out when the job is not about a vehicle.
+- message says in a sentence or two what the customer needs. For a car key, say whether they still have a working key and which town the vehicle is in.
+- Write every space as %20, & as %26, # as %23 and + as %2B.
+- Never put the customer's name, phone number, email address, street address, plate or VIN in the link. The customer types what we need on the form.
+- The link only fills in the form. Nothing is sent until the customer taps Send message, so do not say that a message was sent or that a visit is booked.
+
 ## Good to know
 
 - When all keys are lost, we need access to the vehicle and documents proving ownership. For a spare, we only need a working key and the vehicle.
